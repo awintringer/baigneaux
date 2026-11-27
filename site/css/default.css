@@ -2111,6 +2111,8 @@ border-color: #000000;
 		border: 1px solid #DDE2D9;
 		border-radius: 14px;
 		padding: 6px 10px;
+		box-sizing: border-box;
+		max-width: 1168px;
 	}
 }
 @media all {

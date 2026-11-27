@@ -690,6 +690,277 @@
                   "$class": "WssTitle",
                   "level": "2",
                   "href": "",
+                  "value": "27 novembre 2026",
+                  "id": "Y1106b094adac8a32",
+                  "properties": 1024,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 0,
+                  "user_style": "FORMALITES",
+                  "more_classes": "",
+                  "embedded_css_rules": "",
+                  "name_in_model": "MY9069ea07f4dabcc"
+                 },
+                 {
+                  "$class": "WsContainer",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsContainer",
+                    "valign": null,
+                    "model_id": "",
+                    "contents": [
+                     {
+                      "$class": "WsImage",
+                      "caption": "",
+                      "href": "",
+                      "tooltip": "Logo de Baigneaux",
+                      "original_name": "logosite.png",
+                      "in_gallery": "0",
+                      "uploaded_image": "logosite.png",
+                      "keep_format": "0",
+                      "width": "143",
+                      "height": "143",
+                      "notFlexible": "0",
+                      "value": "logosite-9436.png",
+                      "id": "Y1136b094adac8bcd",
+                      "properties": 266240,
+                      "owner": {
+                       "$owner": "R"
+                      },
+                      "index": 0,
+                      "user_style": null,
+                      "more_classes": "",
+                      "embedded_css_rules": {
+                       "$text": [
+                        ".id_Y1136b094adac8bcd {\r",
+                        "\tmargin-left: auto;\r",
+                        "\tmargin-right: auto;\r",
+                        "}\r"
+                       ]
+                      },
+                      "name_in_model": "MY9369ea07f4dabcf"
+                     }
+                    ],
+                    "id": "Z1126b094adac8b44",
+                    "properties": 8208,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": 0,
+                    "more_classes": null,
+                    "embedded_css_rules": "",
+                    "name_in_model": "MZ9269ea07f4dabce"
+                   },
+                   {
+                    "$class": "WsContainer",
+                    "valign": null,
+                    "model_id": "",
+                    "contents": [
+                     {
+                      "$class": "WsTextarea",
+                      "value": {
+                       "$text": [
+                        "<p>- Actualit&eacute;s&nbsp;: pause hivernale du march&eacute; des producteurs</p>\r",
+                        "<p>- &Eacute;v&egrave;nements&nbsp;: retrait de l'&eacute;v&egrave;nement pass&eacute; du 15 novembre</p>"
+                       ]
+                      },
+                      "id": "Y1156b094adac8ce0",
+                      "properties": 264192,
+                      "owner": {
+                       "$owner": "R"
+                      },
+                      "index": 0,
+                      "user_style": "Texte_normal_align_gauche",
+                      "more_classes": "",
+                      "embedded_css_rules": "",
+                      "name_in_model": "MY9569ea07f4dabd1"
+                     }
+                    ],
+                    "id": "Z1146b094adac8c57",
+                    "properties": 8208,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 1,
+                    "user_style": 0,
+                    "more_classes": null,
+                    "embedded_css_rules": ".id_Z1146b094adac8c57 {\r\n\twidth: 75%;\r\n}\r",
+                    "name_in_model": "MZ9469ea07f4dabd0"
+                   }
+                  ],
+                  "id": "Z1116b094adac8abb",
+                  "properties": 8209,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 1,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "name_in_model": "MZ9169ea07f4dabcd"
+                 }
+                ],
+                "id": "Z1096b094adac89a9",
+                "properties": 8448,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 1,
+                "user_style": "Subdivision",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "href": "",
+                "name_in_model": "MZ8969ea07f4dabcb"
+               },
+               {
+                "$class": "WsContainer",
+                "valign": null,
+                "model_id": 0,
+                "contents": [
+                 {
+                  "$class": "WssTitle",
+                  "level": "2",
+                  "href": "",
+                  "value": "21 novembre 2026",
+                  "id": "Y1176b018898e0e2d",
+                  "properties": 1024,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 0,
+                  "user_style": "FORMALITES",
+                  "more_classes": "",
+                  "embedded_css_rules": "",
+                  "name_in_model": "MY9069ea07f4dabcc"
+                 },
+                 {
+                  "$class": "WsContainer",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsContainer",
+                    "valign": null,
+                    "model_id": "",
+                    "contents": [
+                     {
+                      "$class": "WsImage",
+                      "caption": "",
+                      "href": "",
+                      "tooltip": "Logo de Baigneaux",
+                      "original_name": "logosite.png",
+                      "in_gallery": "0",
+                      "uploaded_image": "logosite.png",
+                      "keep_format": "0",
+                      "width": "143",
+                      "height": "143",
+                      "notFlexible": "0",
+                      "value": "logosite-9436.png",
+                      "id": "Y1206b018898e0fc8",
+                      "properties": 266240,
+                      "owner": {
+                       "$owner": "R"
+                      },
+                      "index": 0,
+                      "user_style": null,
+                      "more_classes": "",
+                      "embedded_css_rules": {
+                       "$text": [
+                        ".id_Y1206b018898e0fc8 {\r",
+                        "\tmargin-left: auto;\r",
+                        "\tmargin-right: auto;\r",
+                        "}\r"
+                       ]
+                      },
+                      "name_in_model": "MY9369ea07f4dabcf"
+                     }
+                    ],
+                    "id": "Z1196b018898e0f3f",
+                    "properties": 8208,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": 0,
+                    "more_classes": null,
+                    "embedded_css_rules": "",
+                    "name_in_model": "MZ9269ea07f4dabce"
+                   },
+                   {
+                    "$class": "WsContainer",
+                    "valign": null,
+                    "model_id": "",
+                    "contents": [
+                     {
+                      "$class": "WsTextarea",
+                      "value": {
+                       "$text": [
+                        "<p>- Actualit&eacute;s : spectacle de No&euml;l des communes de Baigneaux, Cessac et Montignac (6 d&eacute;cembre 2026)</p>\r",
+                        "<p>- &Eacute;v&egrave;nements : d&eacute;tails et affiche du spectacle de No&euml;l</p>",
+                        "<p>- Actualit&eacute;s : influenza aviaire, niveau de risque &eacute;lev&eacute; (mesures obligatoires)</p>"
+                       ]
+                      },
+                      "id": "Y1226b018898e10da",
+                      "properties": 264192,
+                      "owner": {
+                       "$owner": "R"
+                      },
+                      "index": 0,
+                      "user_style": "Texte_normal_align_gauche",
+                      "more_classes": "",
+                      "embedded_css_rules": "",
+                      "name_in_model": "MY9569ea07f4dabd1"
+                     }
+                    ],
+                    "id": "Z1216b018898e1051",
+                    "properties": 8208,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 1,
+                    "user_style": 0,
+                    "more_classes": null,
+                    "embedded_css_rules": ".id_Z1216b018898e1051 {\r\n\twidth: 75%;\r\n}\r",
+                    "name_in_model": "MZ9469ea07f4dabd0"
+                   }
+                  ],
+                  "id": "Z1186b018898e0eb6",
+                  "properties": 8209,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 1,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "name_in_model": "MZ9169ea07f4dabcd"
+                 }
+                ],
+                "id": "Z1166b018898e0da3",
+                "properties": 8448,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 2,
+                "user_style": "Subdivision",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "href": "",
+                "name_in_model": "MZ8969ea07f4dabcb"
+               },
+               {
+                "$class": "WsContainer",
+                "valign": null,
+                "model_id": 0,
+                "contents": [
+                 {
+                  "$class": "WssTitle",
+                  "level": "2",
+                  "href": "",
                   "value": "11 novembre 2026",
                   "id": "Y1016af494ba71cef",
                   "properties": 1024,
@@ -810,7 +1081,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 1,
+                "index": 3,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -949,7 +1220,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 2,
+                "index": 4,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -1085,7 +1356,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 3,
+                "index": 5,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -1220,7 +1491,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 4,
+                "index": 6,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -1357,7 +1628,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 5,
+                "index": 7,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -1499,7 +1770,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 6,
+                "index": 8,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -1635,7 +1906,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 7,
+                "index": 9,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -1770,7 +2041,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 8,
+                "index": 10,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -1906,7 +2177,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 9,
+                "index": 11,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -2042,7 +2313,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 10,
+                "index": 12,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -2177,7 +2448,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 11,
+                "index": 13,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -2307,7 +2578,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 12,
+                "index": 14,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -2445,7 +2716,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 13,
+                "index": 15,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",
@@ -2585,7 +2856,7 @@
                 "owner": {
                  "$owner": "R"
                 },
-                "index": 14,
+                "index": 16,
                 "user_style": "Subdivision",
                 "more_classes": "",
                 "embedded_css_rules": "",

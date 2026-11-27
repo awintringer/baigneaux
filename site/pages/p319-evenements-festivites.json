@@ -623,109 +623,13 @@
                   "$class": "WssTitle",
                   "level": "2",
                   "href": "",
-                  "value": "Novembre 2026",
-                  "id": "Y426a59f457c0aac",
-                  "properties": 1024,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 1,
-                  "user_style": "Title3",
-                  "more_classes": "",
-                  "embedded_css_rules": ""
-                 },
-                 {
-                  "$class": "WsContainer",
-                  "valign": null,
-                  "model_id": 0,
-                  "contents": [
-                   {
-                    "$class": "WssTitle",
-                    "level": "2",
-                    "href": "",
-                    "value": "Marche solidaire Novembre bleu - 15 novembre 2026",
-                    "id": "Y1866ae215f803aa4",
-                    "properties": 1024,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "Title2",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "name_in_model": "MY426a59f482bf2d7"
-                   },
-                   {
-                    "$class": "WsTextarea",
-                    "value": {
-                     "$text": [
-                      "<p>La mairie de Baigneaux organise une marche solidaire pour Novembre bleu, ensemble contre le cancer de la prostate, le dimanche 15 novembre 2026.</p>\r",
-                      "<p>Rendez-vous &agrave; 9h devant la salle des f&ecirc;tes, pour un parcours de 8 km maximum.</p>"
-                     ]
-                    },
-                    "id": "Y1876ae215f803b2e",
-                    "properties": 2048,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 1,
-                    "user_style": "Texte_normal_align_gauche",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "name_in_model": "MY426a59f4a77dc91"
-                   },
-                   {
-                    "$class": "WsImage",
-                    "caption": "",
-                    "href": "",
-                    "tooltip": "Affiche de la marche solidaire Novembre bleu du 15 novembre 2026",
-                    "original_name": "marche-novembre-bleu-2026.jpg",
-                    "in_gallery": "0",
-                    "uploaded_image": "marche-novembre-bleu-2026.jpg",
-                    "keep_format": "0",
-                    "width": {
-                     "$d": "752"
-                    },
-                    "height": {
-                     "$d": "1128"
-                    },
-                    "notFlexible": "0",
-                    "value": "marche-novembre-bleu-2026-6e11.jpg",
-                    "id": "Y1886ae215f803bb7",
-                    "properties": 4096,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 2,
-                    "user_style": null,
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "name_in_model": "MY426a59f4a26b0b5"
-                   }
-                  ],
-                  "id": "Z1856ae215f803a1b",
-                  "properties": 8448,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 2,
-                  "user_style": "Subdivision",
-                  "more_classes": "",
-                  "embedded_css_rules": "",
-                  "href": "",
-                  "name_in_model": "MZ426a59f48a7c81e"
-                 },
-                 {
-                  "$class": "WssTitle",
-                  "level": "2",
-                  "href": "",
                   "value": "Décembre 2026",
                   "id": "Y426a59f46d2bb0c",
                   "properties": 1024,
                   "owner": {
                    "$owner": "R"
                   },
-                  "index": 3,
+                  "index": 1,
                   "user_style": "Title3",
                   "more_classes": "",
                   "embedded_css_rules": ""
@@ -807,7 +711,7 @@
                   "owner": {
                    "$owner": "R"
                   },
-                  "index": 4,
+                  "index": 2,
                   "user_style": "Subdivision",
                   "more_classes": "",
                   "embedded_css_rules": "",
@@ -839,9 +743,11 @@
                     "$class": "WsTextarea",
                     "value": {
                      "$text": [
-                      "<p>La mairie vous propose un spectacle de No&euml;l, le 6 d&eacute;cembre 2026 &agrave; la Salle des F&ecirc;tes.</p>\r",
+                      "<p>En partenariat avec les mairies de Cessac et Montignac, Baigneaux accueille le spectacle de No&euml;l &laquo; Au Pays Enchuint&eacute; &raquo;, le dimanche 6 d&eacute;cembre 2026 &agrave; 15h &agrave; la Salle des F&ecirc;tes.</p>\r",
                       "<p>&nbsp;</p>\r",
-                      "<p>Les d&eacute;tails vous seront communiqu&eacute;s ult&eacute;rieurement.</p>"
+                      "<p>Petits et grands vont d&eacute;couvrir un monde &laquo;enchuinteur&raquo; o&ugrave; les arts du cirque, de la magie, de la musique ainsi que la f&eacute;erie des bulles de savon apporteront l'imagination et la cr&eacute;ativit&eacute; pour sauver le royaume.</p>\r",
+                      "<p>&nbsp;</p>\r",
+                      "<p>Un go&ucirc;ter sera offert apr&egrave;s le spectacle. Inscription aupr&egrave;s de votre mairie, par mail ou par t&eacute;l&eacute;phone.</p>"
                      ]
                     },
                     "id": "Y486a59f7abe6b1f",
@@ -859,19 +765,15 @@
                     "$class": "WsImage",
                     "caption": "",
                     "href": "",
-                    "tooltip": "Affiche du spectacle de Noël 2026",
-                    "original_name": "noel.png",
-                    "in_gallery": "0",
-                    "uploaded_image": "noel.png",
+                    "tooltip": "Affiche du spectacle de Noël « Au Pays Enchuinté », dimanche 6 décembre 2026 à 15h, salle des fêtes de Baigneaux",
+                    "original_name": "flyer_noel_2026.png",
+                    "in_gallery": "1",
+                    "uploaded_image": "flyer_noel_2026.png",
                     "keep_format": "0",
-                    "width": {
-                     "$d": "752"
-                    },
-                    "height": {
-                     "$d": "323"
-                    },
+                    "width": "400",
+                    "height": "600",
                     "notFlexible": "0",
-                    "value": "noel-f338.png",
+                    "value": "spectacle-noel-2026-m.jpg",
                     "id": "Y496a59f7abe6b20",
                     "properties": 4096,
                     "owner": {
@@ -889,7 +791,7 @@
                   "owner": {
                    "$owner": "R"
                   },
-                  "index": 5,
+                  "index": 3,
                   "user_style": "Subdivision",
                   "more_classes": "",
                   "embedded_css_rules": "",

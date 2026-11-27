@@ -1,11 +1,11 @@
 {
- "dump_sha256": "b997df0e068ce029aaf8561c9ac5e7ea5b3d205296b6120f7485cd1c1a6da668",
+ "dump_sha256": "131f403d492ace8871ec684d70c0208d3be2da794f312c8fa62c45ccec149053",
  "entries": [
   {
    "name": "data/fonts/",
    "mode": 16877,
-   "mtime": 1793892791,
-   "atime": 1794413413,
+   "mtime": 1794414958,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101
   },
@@ -13,7 +13,7 @@
    "name": "data/fonts/inter-latin-700-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413390,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "aac638f7503cebb084ec494cf00f75f7d8260d50c2f4e7820bccabba09626a3a"
@@ -22,7 +22,7 @@
    "name": "data/fonts/playfair-display-latin-400-italic.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "ba6bf611a3c2ee0ee424366546d3f2215cac1f92072d5a4a1ef695427da9024d"
@@ -31,7 +31,7 @@
    "name": "data/fonts/inter-latin-600-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413390,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "62553d159189834af73c9a6264704be5b2bee9a08da66a14768d8e5c6ffd2cdb"
@@ -40,7 +40,7 @@
    "name": "data/fonts/playfair-display-latin-700-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413390,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "1b84e1dfe5a2e44e2252547b665a68b2c6d2b9108e06a4937c3afb5f3090ba9a"
@@ -49,7 +49,7 @@
    "name": "data/fonts/manrope-latin-500-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "43974f76e756e6e5c6bb6e260c493c87eee0be51fc860be66c7b61da5a14046d"
@@ -58,7 +58,7 @@
    "name": "data/fonts/manrope-latin-600-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413390,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "4b52f2bf3d110469312cbedd409316b145c19be8cb792a17fa6ba91a91ebb23e"
@@ -67,7 +67,7 @@
    "name": "data/fonts/inter-latin-500-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413390,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "b0e7558f4710a1e255b93e3deefe3aebb19f3bb41c150f685a74d3b1a1c79e87"
@@ -76,7 +76,7 @@
    "name": "data/fonts/inter-latin-400-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413390,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "dd05e326cf8eac3b55acecf29c842ed73e6e6dd06491cf47f7e8800680ab3e33"
@@ -85,7 +85,7 @@
    "name": "data/fonts/OFL.txt",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "40275ecad87458342e639c3b92020194141b6af33ecc1084eeeb71e2deaf69cc"
@@ -94,7 +94,7 @@
    "name": "data/fonts/playfair-display-latin-400-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793997163,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "51c8eae79bf05bbcc1811da8cb56ff69d87d40bafdce8282fea8a43259b4afcb"
@@ -103,7 +103,7 @@
    "name": "data/fonts/manrope-latin-700-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413390,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "a97cf33c625a19ecd47ffb685ff3d140fee83b441c4297ccfed3d300e79757a7"
@@ -112,7 +112,7 @@
    "name": "data/fonts/manrope-latin-400-normal.woff2",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794413391,
+   "atime": 1795770043,
    "uid": 100,
    "gid": 101,
    "sha256": "87b933c1d28d9192885d290d1bbef9958dbc346cf05658d5468776c6d1c99e7f"
@@ -121,7 +121,7 @@
    "name": "data/icon.ico",
    "mode": 33188,
    "mtime": 1789429972,
-   "atime": 1794358207,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "a16210ee7409f238deb824740f149228fe5b779647bc85b35c120c1378fed060"
@@ -129,16 +129,25 @@
   {
    "name": "data/images/",
    "mode": 16877,
-   "mtime": 1793995529,
-   "atime": 1794413413,
+   "mtime": 1795771996,
+   "atime": 1795771996,
    "uid": 100,
    "gid": 101
+  },
+  {
+   "name": "data/images/marche-solidaire-novembre-2026-02.jpg",
+   "mode": 33188,
+   "mtime": 1795267605,
+   "atime": 1795770836,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "9c9279285144230e83ae0e2ed732bed1145aac0e62516804b26caf2143575a7b"
   },
   {
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794352012,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "7be3eaa55670e8e7478f9a21a66a2e1d6d572622c697ed7f07863b15492c0c78"
@@ -147,7 +156,7 @@
    "name": "data/images/1.jpg",
    "mode": 33188,
    "mtime": 1775909585,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "030f149490eda2768189553eba7ab7c31fccab3dd89f48c707da8f217b738f6b"
@@ -156,7 +165,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "c2486e9b923e7978bff4534af986735c28cbd8c5581ecf9426773ecce0647188"
@@ -165,7 +174,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-09-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "d99c81edbf161867dbbad40e15a8ad7fc07ecf0b6277c70d849ee3a10cc1ba95"
@@ -174,7 +183,7 @@
    "name": "data/images/maiade-2026-09-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "fbf59cd59921e4b7d85c297b02c3ff6b78ebc0c522b589e580308a8694ff79f3"
@@ -183,7 +192,7 @@
    "name": "data/images/moustique-tigre.png",
    "mode": 33188,
    "mtime": 1780062472,
-   "atime": 1794343011,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "d2a5f96a45e5907885e4343ab2ecbc8c4bacc16edaa0cc5e8ff864bb6d0b77c7"
@@ -192,16 +201,25 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-05.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "fdc0f83e78f86189cff34ac0548302bd47a1088d715fb528f9e034c10f8b8867"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-22.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770836,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "62d4abd55f66828f2cd5dce5dc15b85b0880e09e17ac4aaefdc4952511981da4"
+  },
+  {
    "name": "data/images/maiade-2026-07.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101,
    "sha256": "c0278392e93d17b0709d4cdcd50cc365347d3ef02cebacccca15eb59bda98a97"
@@ -210,7 +228,7 @@
    "name": "data/images/logosite-253c.png",
    "mode": 33188,
    "mtime": 1774960605,
-   "atime": 1794302965,
+   "atime": 1795709191,
    "uid": 100,
    "gid": 101,
    "sha256": "9f495d3e918857bba37e5964caed23cd67a53178605db38a8d84e80efcc3a5d3"
@@ -219,7 +237,7 @@
    "name": "data/images/plan.jpg",
    "mode": 33188,
    "mtime": 1774971999,
-   "atime": 1793975200,
+   "atime": 1795741194,
    "uid": 100,
    "gid": 101,
    "sha256": "ce92e40b7b248168655e9c9a376304aa994bfb9b1fdd98098fc1cb401fcb2094"
@@ -228,7 +246,7 @@
    "name": "data/images/entre_deux_mers_balades_randos-afe8.jpg",
    "mode": 33188,
    "mtime": 1600171897,
-   "atime": 1794341238,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "3020b6fb51406e5bf6675517cd4a24a823f932b7d1f637ec8858772215eae633"
@@ -237,16 +255,25 @@
    "name": "data/images/fete-du-village-septembre-2026-05-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958562,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "4ac6cb71fc902518ef5aab9e6c745a77828f2aaf3eca71033e7a5ada1e93add7"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-10.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705387,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "2dcbcc9479735fd9db9849545375414391214ec1a4cea933a6fbc004c2191f80"
+  },
+  {
    "name": "data/images/fin2-40ad.jpg",
    "mode": 33188,
    "mtime": 1784668420,
-   "atime": 1794352770,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "fbd6dccfe62bfbe2b44254b5aee24574b40e604d180cf5946d6af5d770efdbbc"
@@ -255,16 +282,25 @@
    "name": "data/images/portrait-a-venir.png",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794349572,
+   "atime": 1795688466,
    "uid": 100,
    "gid": 101,
    "sha256": "348873e648c17368708fd9adec7291b5a4213e3c6194a84ef526d65cb07338f7"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-23.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705402,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "678040571a279f4abc2f13b07322c563eee9a2941241a5a1921aead9413d4699"
+  },
+  {
    "name": "data/images/logosite-9366.png",
    "mode": 33188,
    "mtime": 1774970743,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "d14adbb66ba8b80b0c47e8575f75130842aa62d2da0f12e2bea887ac4fc9aa46"
@@ -273,7 +309,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-09-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "6160045a6339ebe43fc7e8dc350a36621beecda98bc3cde22b2eb81e9bdd6b8c"
@@ -282,7 +318,7 @@
    "name": "data/images/fete-du-village-septembre-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795705404,
    "uid": 100,
    "gid": 101,
    "sha256": "2bca88ea98e7b88d2b335ac6689663b8b36766d433b4cf852097c08c5652717e"
@@ -291,7 +327,7 @@
    "name": "data/images/permanence-france-service-targon.jpg",
    "mode": 33188,
    "mtime": 1776766262,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "3f72b30b1069454a359a8f60a6904f99f11fcd835d9d8230124af996e02a7a8a"
@@ -300,34 +336,34 @@
    "name": "data/images/moulin.jpg",
    "mode": 33188,
    "mtime": 1599749836,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "c931a5f04496a962fe161d2d25614ce5973c434c52c8cec0db9b2fef1dcb9ac3"
   },
   {
-   "name": "data/images/armistice-11-novembre-2026-afcb.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1794239659,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "b4d26a18b04bc4bbd412f26e8eead6f08c4cfddc5e9f4dd02ea17ab4c33659f0"
-  },
-  {
    "name": "data/images/pole-territorial-coeur-entre-deux-mers-vertical-300x221-7268.jpg",
    "mode": 33188,
    "mtime": 1599749117,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "368b21447e346787dfb76db5efda5e9588cab4fc2be04345945b9be30f56f658"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-11.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705388,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "324443061ef4d5915f4e44a8612741d6fc83fe15001136c4fc81603a48c91693"
+  },
+  {
    "name": "data/images/creche.jpg",
    "mode": 33188,
    "mtime": 1587631401,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "a1d396aec173c116de7d0d7a40e22b60a0c8bc1673b0f68a788c79f56e80c6cd"
@@ -336,7 +372,7 @@
    "name": "data/images/989-baigneaux-ecoles-mairie-e735.jpg",
    "mode": 33188,
    "mtime": 1776762407,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "ede320d873a323763c637f82ed58dc6adb1cc673c395418984ad73c94350b63e"
@@ -345,7 +381,7 @@
    "name": "data/images/4-3e61.jpg",
    "mode": 33188,
    "mtime": 1780612367,
-   "atime": 1794344632,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "cf594e6a2b452894952cc9d63aca37650336034bec1cc86f9e2b609f7ac0808a"
@@ -354,16 +390,25 @@
    "name": "data/images/servicespublics33.png",
    "mode": 33188,
    "mtime": 1569423123,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "e3f61f12495a0ff2cfffc680f90d1a57a27421f5393c8644a665e18ee9db1647"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-01-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795756703,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "49e311ab708af251cc727f8f6b2c9879ddfa561419222816d9730170c00c7094"
+  },
+  {
    "name": "data/images/maiade-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966465,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "6f4476d212ed2c27c56e900c9c6ffb9a72d6ddceb7890c5b53321dc276b42154"
@@ -372,7 +417,7 @@
    "name": "data/images/marche-producteur-7-juin-2026-56cf.jpg",
    "mode": 33188,
    "mtime": 1778439647,
-   "atime": 1794273109,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "e2118d28e0b751fbd96ab3acc22f81225b404b95dd0bd22c943abf29eec91b81"
@@ -381,7 +426,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-04-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "322b123710f571d45e3b9154b1d4289e3428b9bc61cd2410bc90b5402dbbbe52"
@@ -390,7 +435,7 @@
    "name": "data/images/photo_bourg.jpg",
    "mode": 33188,
    "mtime": 1775046889,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "4892198cf048b46f077125a9061f5613ecef4db5140237965d9217b2e52353c5"
@@ -399,25 +444,16 @@
    "name": "data/images/erip-e50d.jpg",
    "mode": 33188,
    "mtime": 1623746878,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "1aada418463160b594149f32df50bdd962b1e107d5dbc624d32464ee5b6ffa13"
   },
   {
-   "name": "data/images/vignette-collecte-dons-incendies-2026.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1794364215,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "691a89e6b6ae4296ec11ba0fefc51bf2e505d6bf4faa6551d902019d67219d73"
-  },
-  {
    "name": "data/images/maiade-2026-04-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "46f7b4561a0be3c6e277b9dce9c2e5c3157fd4c3add61a9d96d188f3490eab02"
@@ -426,7 +462,7 @@
    "name": "data/images/portrait-lucas-berthomieu.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794355037,
+   "atime": 1795688466,
    "uid": 100,
    "gid": 101,
    "sha256": "37faebb34c9da873c022a032ecb89385309454563f14b4ac02d02d4552c8c563"
@@ -435,7 +471,7 @@
    "name": "data/images/service-civique-cdc.jpg",
    "mode": 33188,
    "mtime": 1634195334,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "17c566960e73030bbce01d30b8ec9b45440b16af0b2b776b24fd7ab42f23ce3b"
@@ -444,7 +480,7 @@
    "name": "data/images/674619328_1542599914535948_150709793053234548_n-9178.jpg",
    "mode": 33188,
    "mtime": 1776764629,
-   "atime": 1794271092,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "f328806b73c85babd44fe25bf0858ef7e74b95878e62f0d28195c4f01c518390"
@@ -453,7 +489,7 @@
    "name": "data/images/3-66c8.jpg",
    "mode": 33188,
    "mtime": 1780612329,
-   "atime": 1794276577,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "648a29519d069ceb8ebcfe09135d007e2df24bd25127e56f6626b85b665dfa80"
@@ -462,7 +498,7 @@
    "name": "data/images/carte-electorale-e056.jpg",
    "mode": 33188,
    "mtime": 1606382992,
-   "atime": 1794179896,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "1be18343798d730f4197f17801f4dc1b632112fcb84b0b067fb78f4f3227dc8b"
@@ -471,16 +507,25 @@
    "name": "data/images/fete-des-voisins-2026-04-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794073994,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "7af1d01dcb276f545278d08d046a59f54d3a3f3ea68a3a30404cf84dde938d1a"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-05.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705382,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "71b19969bca56bd501daa4542009c72f26461f38d3295bdb812c3705067be35a"
+  },
+  {
    "name": "data/images/fresq3-57d5.jpg",
    "mode": 33188,
    "mtime": 1782242885,
-   "atime": 1794356133,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "43353184d3ae52917736149178bb6ef39abada6908874d33ec88d34488f26b81"
@@ -489,7 +534,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "17ea9d693c3c6d51af9ac4edf440b934f5c9e8dcc9a89a63cb0c8342d97301a9"
@@ -498,7 +543,7 @@
    "name": "data/images/travaux-novembre-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1793996632,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "4acb6466d8865d0bdfdbec2a011548cf143b03ffa0692ee1b1becb5cf4b775cf"
@@ -507,7 +552,7 @@
    "name": "data/images/fete-des-voisins-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794073994,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "48633073bf6f7f166944844e3ca1aeb003545fcc8748776f6e32e42363a1f3c3"
@@ -516,7 +561,7 @@
    "name": "data/images/journee-citoyenne-mai-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794300992,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "ca3eda20243ad173409e50dfb6b57baa3a2c69c5f630e14d2ccf06be99261be9"
@@ -525,16 +570,34 @@
    "name": "data/images/flyer_noel_2026-0585.png",
    "mode": 33188,
    "mtime": 1792176862,
-   "atime": 1794413391,
+   "atime": 1795770043,
    "uid": 100,
    "gid": 101,
    "sha256": "70d855c0ed2f36965fa3ca44db4eb9eb0021716250e1dc9d4f5885ce82d3357a"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-19-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770837,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "8b6277c20a27eb08f7de8262961c0879e032b20a1e0db2e49cb1b54188c8a544"
+  },
+  {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-17.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705395,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "b37e6d81082a53c7681766722a9bd99e65ac1c761910a476b9c671745066cfa3"
+  },
+  {
    "name": "data/images/marche-producteur-7-juin-2026.jpg",
    "mode": 33188,
    "mtime": 1775824098,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "af37729e96933abc2542e6f3bbdb974072491979463789fe9591d35321356e07"
@@ -543,7 +606,7 @@
    "name": "data/images/maiade-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "4bde5125fa6a61b9d84cf5a9c5354614dfad1ef0e7530650a870bd54874940cc"
@@ -552,7 +615,7 @@
    "name": "data/images/otv-5c4a.jpg",
    "mode": 33188,
    "mtime": 1780503057,
-   "atime": 1794349526,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "54a9abc4776d33ef26df069cf4a0ebc6cf0c88ea8118936fddd568f7f32758ed"
@@ -561,7 +624,7 @@
    "name": "data/images/prefecture-625f.jpg",
    "mode": 33188,
    "mtime": 1606382592,
-   "atime": 1794353544,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "323cfbfcc473317ba5796c87ef0b439ada075a422455805ee4e2eb1f89f09c26"
@@ -570,7 +633,7 @@
    "name": "data/images/flyer_fete_village_report----.png",
    "mode": 33188,
    "mtime": 1782138303,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "38825e00e6edc38dece6782ce165fb31dcdba731ea365c74ef45e9187812fd8e"
@@ -579,7 +642,7 @@
    "name": "data/images/permis-carte-grise.jpg",
    "mode": 33188,
    "mtime": 1587048739,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "a6d1fc3916e7d51fc189d8ea73602c5ca10416128f3ac6c29dd6c5df3aa7cd3e"
@@ -588,7 +651,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "14140515750fb20c82b1f4ce03789e6e78adf49168866188ae0b1c0f6d8d0c4e"
@@ -597,7 +660,7 @@
    "name": "data/images/fete-du-village-septembre-2026-08.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795705412,
    "uid": 100,
    "gid": 101,
    "sha256": "0d533f07e3d20189abd63ad1f012ee144bb15c9e41b677491527893efba829c5"
@@ -606,7 +669,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "e207a7cfabbc393032113621d9a24d404b23d2081ea7a7aaa65ce67bea220f24"
@@ -615,7 +678,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-06-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975200,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "379aaaa70fc46153dddb8c9641d2b51e458a72944bfbf59b303920dac5fa060d"
@@ -624,7 +687,7 @@
    "name": "data/images/march--noel2026-5ec0.jpg",
    "mode": 33188,
    "mtime": 1790082564,
-   "atime": 1794413391,
+   "atime": 1795770043,
    "uid": 100,
    "gid": 101,
    "sha256": "fa0bec2a30aa54514075569c98d354b905d65189a32c8114498996f637798247"
@@ -633,7 +696,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-12-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "9d8927ef9b69e80662560ae753a9c4099791ea3d07e2b10351a10969ce3d718c"
@@ -642,7 +705,7 @@
    "name": "data/images/805936917_1685057420290196_4756351671686396280_n-9faf.jpg",
    "mode": 33188,
    "mtime": 1790074275,
-   "atime": 1794359138,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "e17bf431a791d9b1adb2d6fb4e06121da022ff712f2e408c1426c2bf8052cea0"
@@ -651,7 +714,7 @@
    "name": "data/images/sch--ma-ads-okjpg_li.jpg",
    "mode": 33188,
    "mtime": 1598262959,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "d378193881bbd4de5ca6977178223fb373367429650a8ae43992256d80fe8fc6"
@@ -660,7 +723,7 @@
    "name": "data/images/logosite-6566.png",
    "mode": 33188,
    "mtime": 1775047091,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "4803a1277cea4429cc53d16182d43d0d4bf1f0510300bce0fc48b9801216be04"
@@ -669,7 +732,7 @@
    "name": "data/images/fetebaigneaux2026flyer-c199.png",
    "mode": 33188,
    "mtime": 1778439965,
-   "atime": 1793995554,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "a86bf867da35e1769b437127b0f8474b791c94a38008accba6d565c7b00a05da"
@@ -678,7 +741,7 @@
    "name": "data/images/entre_deux_mers_balades_randos.jpg",
    "mode": 33188,
    "mtime": 1600171879,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "fe7f86b2099d11db93b8616230be39a18a7ed0036b699f3495ab9e4bc00dc140"
@@ -687,7 +750,7 @@
    "name": "data/images/loisirs.png",
    "mode": 33188,
    "mtime": 1587474924,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "cb392a96d73daf44f4050c4db421eb0e60b9d620506d11093909faaa045aa65e"
@@ -695,8 +758,8 @@
   {
    "name": "data/images/background/",
    "mode": 16877,
-   "mtime": 1794001195,
-   "atime": 1794413407,
+   "mtime": 1794414958,
+   "atime": 1795770832,
    "uid": 100,
    "gid": 101
   },
@@ -704,7 +767,7 @@
    "name": "data/images/background/1442_banner.png",
    "mode": 33188,
    "mtime": 1793997819,
-   "atime": 1794413390,
+   "atime": 1795770042,
    "uid": 100,
    "gid": 101,
    "sha256": "554b28909f0f75725b93ab34716887b4506f958266b74f1d76632810e3ac2f36"
@@ -713,7 +776,7 @@
    "name": "data/images/background/icone-maison.svg",
    "mode": 33188,
    "mtime": 1794000844,
-   "atime": 1794237557,
+   "atime": 1795698325,
    "uid": 100,
    "gid": 101,
    "sha256": "33505501932ecd99b7180d84222c257707f1f3e608fa726defc00122c8165f15"
@@ -722,7 +785,7 @@
    "name": "data/images/background/1445_fond_banniere_services33.png",
    "mode": 33188,
    "mtime": 1569423299,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "49f0cee1b2d9e1be13231b6e87383b26f77bd504a9666bd1c1de312d67c57914"
@@ -731,7 +794,7 @@
    "name": "data/images/background/1231_logositepetit.png",
    "mode": 33188,
    "mtime": 1790255894,
-   "atime": 1794413390,
+   "atime": 1795698970,
    "uid": 100,
    "gid": 101,
    "sha256": "24f37aa7f331fa3a3e19a39909339e43504bb18bc53d5b0a46552a9864a8c972"
@@ -740,7 +803,7 @@
    "name": "data/images/1-4906.jpg",
    "mode": 33188,
    "mtime": 1775909608,
-   "atime": 1794349673,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "f2e96194137a5acb434ffefe586951a99c06901eb16aa6bf64c0d63a16a32270"
@@ -749,16 +812,25 @@
    "name": "data/images/fete-des-voisins-2026-06-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794073994,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "6d509eec64061d7a7661cd4305c5bd3bb9a648067fba79067c51f20c3158b594"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-15.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705393,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "5d55c00ab8634a507dac0765d2a989365740f7776511680ff0ad0a4808c74f99"
+  },
+  {
    "name": "data/images/cni.jpg",
    "mode": 33188,
    "mtime": 1587048284,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "4a7fab314bc749ba088d0c25c793c504ab1b2e691775c99fe0cc7359cab5d452"
@@ -767,7 +839,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-11-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083225,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "d4089b5277448359d8d235cc402c96072bef8f5cad417c579f4859c86a356670"
@@ -776,7 +848,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-05-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794066039,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "be33385dd87f4f1d7ab6c36803bc68fd82b030b52890b86d6a07720002191954"
@@ -785,7 +857,7 @@
    "name": "data/images/1-745b.jpg",
    "mode": 33188,
    "mtime": 1780612113,
-   "atime": 1794350752,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "d8ed21489416209331019ce13abe461d0f1de0a340bb78ba18d9c4ae45b9e94b"
@@ -794,7 +866,7 @@
    "name": "data/images/cdc.png",
    "mode": 33188,
    "mtime": 1776762766,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "2d6eddd9adf02eeb1f2ef02160cf97b206fdd3b2c328a090828704c58f5d379a"
@@ -803,25 +875,16 @@
    "name": "data/images/cim.jpg",
    "mode": 33188,
    "mtime": 1792242052,
-   "atime": 1793975201,
+   "atime": 1795770837,
    "uid": 100,
    "gid": 101,
    "sha256": "fb2aad01b3f9f989c4fbf7a741c4f393ced939989d5e8ae939ef5ea346a1141c"
   },
   {
-   "name": "data/images/vignette-maiade-2026.jpg",
-   "mode": 33188,
-   "mtime": 1793979654,
-   "atime": 1794413390,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "719b53896e3e693531947b68cdb87ab2e8fd4d6847a870827d295f965f6672b4"
-  },
-  {
    "name": "data/images/marche-et-vide-grenier-juin-2026-08-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083225,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "0423d62fac86c3519d9a353c884da220768f904afe0215b8228fcf09c806b37d"
@@ -830,7 +893,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-05-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "27f0bed9c6c83faaf3eb6bffa52acb7a065e71f8d9ca1032490bc5af21f9a78e"
@@ -839,7 +902,7 @@
    "name": "data/images/logosite-33ff.png",
    "mode": 33188,
    "mtime": 1774970753,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "d14adbb66ba8b80b0c47e8575f75130842aa62d2da0f12e2bea887ac4fc9aa46"
@@ -848,7 +911,7 @@
    "name": "data/images/incendie_20260915.png",
    "mode": 33188,
    "mtime": 1789430271,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "7f3ef4d9b5eaf723f58aea9b5884b097953ebee01df0d60daf845354fd29e60a"
@@ -857,7 +920,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794076425,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "69490a762c30546429fdfee50b78161c8f61e3f5f8b9fe362c0b625ac164c4ea"
@@ -866,7 +929,7 @@
    "name": "data/images/fresq3.jpg",
    "mode": 33188,
    "mtime": 1782242885,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "697b3d516ed04ac30ec18377ba8eb8fa073938c5cef1ce369a97f91221f87187"
@@ -875,16 +938,52 @@
    "name": "data/images/msptargon-4d7f.png",
    "mode": 33188,
    "mtime": 1777630545,
-   "atime": 1794345810,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "6b8cfc2dd1bf986abc11a3dbf49991ed05fd700f0c295ccd1871779c72e92579"
   },
   {
+   "name": "data/images/vignette-influenza-aviaire-2026.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795690791,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "6e6f919a0c1d0e4d6d96cc8653a2cbe4ae98d155a94357930b43efd8d4ad9c74"
+  },
+  {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-23-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770838,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "af0a4ae26084110e818ab1d1f87373b0872fcded760d0c1a74ed4e32255b05f0"
+  },
+  {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-04-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795756703,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "b8cbe18f976cfa7ce7fe07f3e6a221b284ba594e3c03693860e81aa81b3b179a"
+  },
+  {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-15-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770838,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "07a3ee3dd83a27596472b6700b408975c25d7ea55894e1ce677090b9755adb2d"
+  },
+  {
    "name": "data/images/soiree-dansante-septembre-2026-04-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794066039,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "f1501e49a8242ea87586c7f332c4e63e98abbe24f74556dfa0e11bca41e4aab4"
@@ -893,16 +992,25 @@
    "name": "data/images/travaux-novembre-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794385054,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "152eca82220f26619ede69e8bdae4a8e1aba78fc1c0dfc253f2265db8e562b78"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-14.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705392,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "ac6dff8b706ce4b602d31b03524f890da8a0a5f7e58f8403174282edc54552b8"
+  },
+  {
    "name": "data/images/march--noel2026-e991.jpg",
    "mode": 33188,
    "mtime": 1790082506,
-   "atime": 1793975201,
+   "atime": 1795705375,
    "uid": 100,
    "gid": 101,
    "sha256": "89a5971c82a6e6c3d791ee4df0bd98bda39a6174551d0864681bc147c3098809"
@@ -911,25 +1019,43 @@
    "name": "data/images/---consulter.jpg",
    "mode": 33188,
    "mtime": 1588086697,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "f4e6aeb9f99a07b9bbe1a946e39fdeb4915c7557d326bd365a009ce06bc7d35e"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-19.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705397,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "f325c992913936c8d1287f29e3844bd11a794964b90ca33c8d7840e7e8fefeef"
+  },
+  {
    "name": "data/images/conseil.jpg",
    "mode": 33188,
    "mtime": 1601554719,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "676df3dd8d5782992d290347e6c6c5f6632ef5ed4153264651d2ea8fa79a3e86"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-04.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705381,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "da34a7a526e396eaaed17888025a8c4df718d73a9afec1d375cb7750d2da73b8"
+  },
+  {
    "name": "data/images/assistante-7e52.jpg",
    "mode": 33188,
    "mtime": 1606386157,
-   "atime": 1794339815,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "79107a1b854e29c468a5dad39cf407ec83435581a1ab31f7e3205d2c09959df1"
@@ -938,7 +1064,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-10.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "e67e86c4c2040c20df2e820d0087874a16e9ebfcb383d36932a5d541e154de93"
@@ -947,7 +1073,7 @@
    "name": "data/images/fin1-9f24.jpg",
    "mode": 33188,
    "mtime": 1784668417,
-   "atime": 1794347288,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "7abea89de9b23906b07de3fc5b9784e688c5cbe39871586a80fec2028e5f61c4"
@@ -956,7 +1082,7 @@
    "name": "data/images/otv-f8ce.png",
    "mode": 33188,
    "mtime": 1780143668,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "a36e785ec4789477943719465b339ab874a846bccf27f2f1f64757a71fa34118"
@@ -965,7 +1091,7 @@
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-54--2-.jpg",
    "mode": 33188,
    "mtime": 1774912431,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "fe1170dd434caacf7be7c49b861ea2afd062b853157643e03015451f28165cbd"
@@ -974,7 +1100,7 @@
    "name": "data/images/maiade-2026-06.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "da7195c0ac8b73188d64821fe698567abf4d9d11c42b5f1c7d49d30a9537f671"
@@ -983,7 +1109,7 @@
    "name": "data/images/logo_visorando_hori.png",
    "mode": 33188,
    "mtime": 1600172428,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "50ea18f8c2cac628d5fcc7e67f50c29d1d9d1bfca2827c3557fa21edd42271a1"
@@ -992,25 +1118,16 @@
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-57.jpg",
    "mode": 33188,
    "mtime": 1774912208,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "4ce73228f984bc09d862237b4190d1f4f8021b1e6018c19ff3b36996806dbca9"
   },
   {
-   "name": "data/images/armoiries-7e86.png",
-   "mode": 33188,
-   "mtime": 1780395489,
-   "atime": 1794358351,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "d1d73a7e9b42c544d2c46aa6654cbd359b18d4a72f79f8fba8775c624539b1f5"
-  },
-  {
    "name": "data/images/logosite-df86.png",
    "mode": 33188,
    "mtime": 1774970743,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "89f0278c37b3cc7243cdad6663034aeb6057b99fce78c2e719e0ef5ba8207243"
@@ -1019,25 +1136,16 @@
    "name": "data/images/soiree-dansante-septembre-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794066039,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "c4a958f7f69fcc9615ef9ad238d9ea08812c5a3d2bd07d628830352ded24bbc8"
   },
   {
-   "name": "data/images/armistice-11-novembre-2026-67c8.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1794333187,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "ab0eb629276559320618cc0c0663bfeaff6564326f4824af1dfb68612903ea37"
-  },
-  {
    "name": "data/images/multi-accueil.png",
    "mode": 33188,
    "mtime": 1587473556,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "aceed2b847d10ecf773ebbc9c681ffa887e2db54b8b5370ac19bcabe1d292fa6"
@@ -1046,7 +1154,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-04.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795754432,
    "uid": 100,
    "gid": 101,
    "sha256": "fae563b85b2fee5d6b0b6005121662080abeee2cf7c4eee8ebc4464685accc2b"
@@ -1055,7 +1163,7 @@
    "name": "data/images/logo_visorando_hori-1cb8.png",
    "mode": 33188,
    "mtime": 1774975186,
-   "atime": 1794344080,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "79712cd234c0a8664a0dc29da0be905865307516f3c0412a7b64b7239b896bba"
@@ -1064,7 +1172,7 @@
    "name": "data/images/maiade-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793953705,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "9c63908d48d29abe6797805080bb706230ea6b64874a495366d5cea8bb810d21"
@@ -1073,7 +1181,7 @@
    "name": "data/images/2-87ff.jpg",
    "mode": 33188,
    "mtime": 1775909613,
-   "atime": 1794350294,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "8dfa1bf2930a5d5699506e2c67a01261d4b49e3f96330a6f5192f3c65657edb9"
@@ -1082,7 +1190,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-06-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "9a584fb738b6526d23434eff53c2bbed00840fffb7f3a035dc0f65778b019118"
@@ -1091,7 +1199,7 @@
    "name": "data/images/fete-du-village-septembre-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958562,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "efccb22adcfd579b81171d4c490302e3809da627c89f3732a71d251f3227b720"
@@ -1100,7 +1208,7 @@
    "name": "data/images/whatsapp-image-2026-06-07-at-13-15-25-214c.jpg",
    "mode": 33188,
    "mtime": 1780992880,
-   "atime": 1794347979,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "14c0e171f3e49fa7207fabf1387412afec1f1d3fa888222ec3ff354c1894cd8e"
@@ -1109,7 +1217,7 @@
    "name": "data/images/commission.jpg",
    "mode": 33188,
    "mtime": 1603206162,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "90631d7f6e0ca231363cef47bdd701605947c7d19beea8a30e55623d1cac5b51"
@@ -1118,7 +1226,7 @@
    "name": "data/images/permis-d-am--nager.png",
    "mode": 33188,
    "mtime": 1599746967,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "ec6ede4290de8f9746fe3e4db857067639d7072170dc548a8ce4dad85604dec4"
@@ -1127,16 +1235,25 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-07.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "31524680ce4e273f5431e99f08dd557a498da703197c870d195ddca5711287b2"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-21.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795700252,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "be8d1ac135d61978bc8376bcaf992181ced45cc63c44a27c22a8b54ff4ed9a90"
+  },
+  {
    "name": "data/images/whatsapp-image-2026-07-27-at-16-00-55--1-.jpg",
    "mode": 33188,
    "mtime": 1785162313,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "f3fb2208e6cf4eced3dbc56d49ec7de357188d540b9f1e1747c4135decb33d94"
@@ -1145,7 +1262,7 @@
    "name": "data/images/3-dc04.jpg",
    "mode": 33188,
    "mtime": 1789430504,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "982ddc48efb46ae142d8089ec5af2eee09a156ae789f205706f70058e845a728"
@@ -1154,25 +1271,16 @@
    "name": "data/images/portrait-christophe-guilhon.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794357029,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "6e830caeed1596f9c7f710431a924602c9040335c2f86391a00705e039e0aa38"
   },
   {
-   "name": "data/images/noel-f338.png",
-   "mode": 33188,
-   "mtime": 1784281193,
-   "atime": 1793995554,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "bd8c72492007767c04f4c1fcf993ff7f1cfc3ce04d6a05815e45e7ba0f43ea17"
-  },
-  {
    "name": "data/images/carte-electorale.jpg",
    "mode": 33188,
    "mtime": 1587455778,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "27bedddab8366cf632e0b720276791caa38baf455bdc992ba1f98217ff5282ef"
@@ -1181,7 +1289,7 @@
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-53.jpg",
    "mode": 33188,
    "mtime": 1774912080,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "f8ced2d39bc03da7ca9456582600ab2431a124378ae7d70600d40963f4f0c4be"
@@ -1190,7 +1298,7 @@
    "name": "data/images/maiade-2026-13.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794164792,
+   "atime": 1795685031,
    "uid": 100,
    "gid": 101,
    "sha256": "924d891b02708e9b757c8e888c35ada954514fc5d1cbebd5f15ad5ff3af22741"
@@ -1199,7 +1307,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "c0974b626180fc8ab5f09c12a7f2122a2ad4f2c154f9848e1decf35a0abaa906"
@@ -1208,7 +1316,7 @@
    "name": "data/images/menu_sept2026.png",
    "mode": 33188,
    "mtime": 1788689594,
-   "atime": 1794346984,
+   "atime": 1795700805,
    "uid": 100,
    "gid": 101,
    "sha256": "a34dab2eb4b8d945560e3f8ed4865ee4aa96ecfea5fb5121c851eb83ee7d8a8e"
@@ -1217,7 +1325,7 @@
    "name": "data/images/3-b605.jpg",
    "mode": 33188,
    "mtime": 1789430530,
-   "atime": 1794349281,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "f90d0f3799d59b59ddf39c691f19e6a365b1f2ca829a7975ae0f95893a62f4cf"
@@ -1226,7 +1334,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "36899b5ca5982e9cf95f64b3052fd469fc6ee0f4409bda16215a6ea558a386af"
@@ -1235,61 +1343,52 @@
    "name": "data/images/soiree-dansante-septembre-2026-06.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "91be65336a1e4f8a84ceb04bae1e17e4ac488fad1dd4ed150e3a0d23c653fccd"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-24.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705403,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "d9c345f80d4a02dc3edf9e142b2bc4a7b2516ff03400d0946259c9addb1b935a"
+  },
+  {
+   "name": "data/images/marche-solidaire-novembre-2026-01-m.jpg",
+   "mode": 33188,
+   "mtime": 1795267605,
+   "atime": 1795770838,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "1046ded6fa407d9a478b3bf578d8da07ce3625335663fbd032eb49f8cfeeb7fa"
+  },
+  {
    "name": "data/images/portrait-sandrine-allain.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794350043,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "31cc7e48d617a3ceffe539250a245f22dc49a15c8078d9dd666779f6df036954"
   },
   {
-   "name": "data/images/vignette-incendie-20260915.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1794390077,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "e6a6daf3dcbfef057166dd06269a842572037effc81f2792808ba3d7668eb3d2"
-  },
-  {
    "name": "data/images/whatsapp-image-2026-07-27-at-16-00-55.jpg",
    "mode": 33188,
    "mtime": 1785162301,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "c470ff0a44886e1baea5c43a3ee1a908e6dfccfb5ad5344a4016cbc38fd849bc"
   },
   {
-   "name": "data/images/noel.png",
-   "mode": 33188,
-   "mtime": 1784281192,
-   "atime": 1793975201,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "1125cbd2818f80a29cf96fc4aed3fce069e3f199383dcc2f6a43c546f6fa4ad0"
-  },
-  {
-   "name": "data/images/marche-novembre-bleu-2026.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1793975201,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "78fbaf9f9acb2d7b7d36376285b68bbf6185a78a520ebf55f99724b817f7b550"
-  },
-  {
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05--3--01f4.jpg",
    "mode": 33188,
    "mtime": 1792242077,
-   "atime": 1794358401,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "a123f982bd8919385159b518360416c51dc43b9f6117b322044b8dc066dab11e"
@@ -1298,7 +1397,7 @@
    "name": "data/images/logosite-bdcd.png",
    "mode": 33188,
    "mtime": 1774970768,
-   "atime": 1793975201,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "d14adbb66ba8b80b0c47e8575f75130842aa62d2da0f12e2bea887ac4fc9aa46"
@@ -1307,7 +1406,7 @@
    "name": "data/images/portrait-sophie-bassan.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794339988,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "578f3e784d39af6df030d8310f879a46ec3c6c85a54f1153eff3ae45963cb6d8"
@@ -1316,7 +1415,7 @@
    "name": "data/images/fete-des-voisins-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794073993,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "d018f1273476dddac34f711690a6ff355a4c1a0b98d6f410aa094ff7bbbaa668"
@@ -1325,7 +1424,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "b7ab6b75b6ed0f5b0d32c9af148a9ff05dfc66ddf59907677f9816a2a5985b67"
@@ -1334,7 +1433,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794349189,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "3b7e3822de0d51c05e4954bb7fdfa81af5770b87232a01b1bdae802895d05ee4"
@@ -1343,7 +1442,7 @@
    "name": "data/images/maiade-2026-08.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794132945,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "5594fb781ff5cca7a346013ac33ec23f9062faf8768c330ea3a8cf136ee45d67"
@@ -1352,7 +1451,7 @@
    "name": "data/images/maiade-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "5ef0bc197d0f0aaa63e6fcef293f1f1f2ceaba569be41b6bc638546223420b14"
@@ -1361,16 +1460,25 @@
    "name": "data/images/relais.png",
    "mode": 33188,
    "mtime": 1587471216,
-   "atime": 1793975202,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "d77749ab7e6d00848de7aa0ded46d9b3a76e925b7b629806c06a4272b8fbddd6"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-16.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705394,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "995d6f28d6f800ea3bc658fe0615a951c474ed9b720214422b92f4ab8260aef6"
+  },
+  {
    "name": "data/images/fresq2-e870.jpg",
    "mode": 33188,
    "mtime": 1782242948,
-   "atime": 1794351349,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "073fa69d27af440a3dfe7632459c495890e5781003f6996cddf1b4175478d78d"
@@ -1379,16 +1487,25 @@
    "name": "data/images/ptisoiree-af4c.png",
    "mode": 33188,
    "mtime": 1790255235,
-   "atime": 1793975202,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "68ed90c9ac7171481beba76bd26438669646223b27490c82b003567430ba8412"
   },
   {
+   "name": "data/images/vignette-ceremonie-11-novembre-2026.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770042,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "92aabbb52bfbd68c786ea7f4069d0ae5bdd00175157a07d2b21dcc6e156c2e31"
+  },
+  {
    "name": "data/images/fete-du-village-septembre-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794317416,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "590e7d2a335334b54af47252ed3bb33421e4a3610c96da81e97d412fd783913c"
@@ -1397,7 +1514,7 @@
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05--2-.jpg",
    "mode": 33188,
    "mtime": 1792242067,
-   "atime": 1793975202,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "d47c4739be05d65a6930c5e1f07e208ef6c2dec6ce09af374848787aa1372bb3"
@@ -1406,7 +1523,7 @@
    "name": "data/images/assistante.jpg",
    "mode": 33188,
    "mtime": 1587470394,
-   "atime": 1793975202,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "45d049a0fb5215b755a7384bede16b8f5c816278fb399c6a436a13cdd84903fe"
@@ -1415,7 +1532,7 @@
    "name": "data/images/fetebaigneaux2026flyer.png",
    "mode": 33188,
    "mtime": 1778439957,
-   "atime": 1793975202,
+   "atime": 1795770838,
    "uid": 100,
    "gid": 101,
    "sha256": "7e2074512180fb285b03cf1889d5201a1c3fbf1144cb84a575296c83bb3353a9"
@@ -1424,7 +1541,7 @@
    "name": "data/images/permis-d-am--nager-96ef.png",
    "mode": 33188,
    "mtime": 1774909176,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "0536414f2441302a213e13b29e511fd0fd0fb22e4a24e244552d3f1d1b9a1fd9"
@@ -1433,25 +1550,43 @@
    "name": "data/images/fete-des-voisins-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795714839,
    "uid": 100,
    "gid": 101,
    "sha256": "6f2b5e4f9f371c48a945e0e2f05c190b9de345c93a6ea839d87042a0e3899acc"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-05-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795756703,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "8f1afab350ade60e3958f84bc8904b5ec80b71bc7e21405c692338f55811f4c1"
+  },
+  {
    "name": "data/images/cim-4a45.jpg",
    "mode": 33188,
    "mtime": 1792242090,
-   "atime": 1794349024,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "549e1563eb774e7cf7deff09fe4b8fa29244c257d025d7308f689274861983ed"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-07.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795697676,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "404bfb6f11a405aa18a7ba656b23eb2018f4854671820167b8bf31cbe9e635e4"
+  },
+  {
    "name": "data/images/soiree-dansante-septembre-2026-05.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "e3903739162aa387afef2d0df3c2f4b57dc8536da6df1546237e9c95e0fccb21"
@@ -1460,7 +1595,7 @@
    "name": "data/images/cu-e9b5.jpg",
    "mode": 33188,
    "mtime": 1599578331,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "d3e7b48e0844f66ecc1f163105bdf547647a73eea529dc59bd2b0bca5b7fd85f"
@@ -1469,16 +1604,25 @@
    "name": "data/images/whatsapp-image-2026-07-15-at-11-32-31-d5de.jpg",
    "mode": 33188,
    "mtime": 1784280002,
-   "atime": 1794354325,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "36c7d2261f2d178e4de5a58c80d07335fc96bbf51f87f294fda0c3fa7af6bd23"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-09.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705386,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "b12e51f350702e33df1bba4a0f144aeb091046da66b7815a33be269835ccb912"
+  },
+  {
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-58--2-.jpg",
    "mode": 33188,
    "mtime": 1774911246,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "8d46a0eb1ec6412df53efd4bec7706f708e026a3aae9f440b9a274acf7d03f1e"
@@ -1487,7 +1631,7 @@
    "name": "data/images/otv.jpg",
    "mode": 33188,
    "mtime": 1780062695,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "5e63d81e87be8ac3a88e500ebd9aad3db34717e41e562a70dee9e64f12d1912c"
@@ -1496,7 +1640,7 @@
    "name": "data/images/conseil-fcc2.jpg",
    "mode": 33188,
    "mtime": 1601554719,
-   "atime": 1794136648,
+   "atime": 1795688466,
    "uid": 100,
    "gid": 101,
    "sha256": "64df4f76cb3bb49288c78e5e3c4152a769e7ae4933929047cd85da537596b0fe"
@@ -1505,7 +1649,7 @@
    "name": "data/images/maiade-2026-12-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "fb5407c2bc0f7cf5051a77ebe6a9aab3388a524872276fc5bc5f7cea0fa9d61e"
@@ -1514,7 +1658,7 @@
    "name": "data/images/branches-69f5.png",
    "mode": 33188,
    "mtime": 1780143922,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "7e9efa65f279f64c5f8350ee6edb539ab0694a9cfc9aaf4c01aa8faee0280e60"
@@ -1523,7 +1667,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-12.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "9b6c0d75ac1224a5867e7a2471a65215f04d2f6d9f4685ba4e2efe2bc17717c0"
@@ -1532,7 +1676,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-07-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "d0978548b79aa9346c0e0db045bd8cbc49ac2558319ee0177e7864fb3a12b282"
@@ -1541,7 +1685,7 @@
    "name": "data/images/3-74b5.jpg",
    "mode": 33188,
    "mtime": 1780612279,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "adcf7f33da542dd9d6881f15b368b39d5f42deab710d50434374f0d3736255be"
@@ -1550,7 +1694,7 @@
    "name": "data/images/porter-plainte-9c09.jpg",
    "mode": 33188,
    "mtime": 1780062731,
-   "atime": 1793926334,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "9ff2afb484fc251d957ca761f6418f08c5e0f58423477f86801e04f7bbd9a192"
@@ -1559,7 +1703,7 @@
    "name": "data/images/2-f71f.jpg",
    "mode": 33188,
    "mtime": 1789430499,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "241f1d1bb3259d6c2e8a34d50477b998d6e411958d9a35a921299bf1d2180c3e"
@@ -1568,7 +1712,7 @@
    "name": "data/images/whatsapp-image-2026-07-27-at-16-00-55--1--7e8f.jpg",
    "mode": 33188,
    "mtime": 1785162321,
-   "atime": 1793996633,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "75bff62b06d9afa7d4950757bc6c9ab3cf7e5ac929bf34aa1dfa20950f328aeb"
@@ -1577,7 +1721,7 @@
    "name": "data/images/loisirs-e503.png",
    "mode": 33188,
    "mtime": 1776890686,
-   "atime": 1794345340,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "5c88856f4a7da2e62ba5ac8e49145658eb778564ab6e18fa9606de19da0b488f"
@@ -1586,7 +1730,7 @@
    "name": "data/images/maiade-2026-05.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "9683ff07c55325dc84b4ed484ba96759d14eedbebd0cfaee3e42fcfda4b13e2b"
@@ -1595,7 +1739,7 @@
    "name": "data/images/portrait-thierry-donval.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794355510,
+   "atime": 1795688466,
    "uid": 100,
    "gid": 101,
    "sha256": "977f804ec69e1d39cb396f2a386c5a9036c89e8d50b5dd2d76f4cf7ea94865b7"
@@ -1604,7 +1748,7 @@
    "name": "data/images/whatsapp-image-2026-06-07-at-13-15-25-3d6f.jpg",
    "mode": 33188,
    "mtime": 1780992862,
-   "atime": 1794384273,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "5df3770c11e8dc489d00c86a7ccb5de12f1d357b38a721d6543609aff04362ca"
@@ -1613,7 +1757,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-04.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "efb69ae27f33d1cc4aca3eb3e082d25e7fe3a5128ccadc27714ca844b8b70485"
@@ -1622,7 +1766,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-08-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794066040,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "7677293193a9dd65100701c18e7a5b043966a1fa7bb854ffbf1b9c240d1a49cf"
@@ -1631,7 +1775,7 @@
    "name": "data/images/fresq4-255b.jpg",
    "mode": 33188,
    "mtime": 1782242894,
-   "atime": 1794347447,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "5e03fae78e04deedc5214151f573883415b79d76c082bebae1de49c91276280f"
@@ -1640,7 +1784,7 @@
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-56--1-.jpg",
    "mode": 33188,
    "mtime": 1774912126,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "473abccff7980446e18f5026d9d000da3dd4585d95e4af2329bd7a9812f52610"
@@ -1649,7 +1793,7 @@
    "name": "data/images/flyer_fete_village_def_v3-34eb.png",
    "mode": 33188,
    "mtime": 1781703893,
-   "atime": 1794356980,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "b8bf9879b58a4bbb0648fa95a9f12a573424690384d7c0ed39a0abc9c13e4644"
@@ -1658,7 +1802,7 @@
    "name": "data/images/odyssee2m-e097.png",
    "mode": 33188,
    "mtime": 1777474552,
-   "atime": 1794358556,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "cb6f4a0ca1bead57ed541dbbf4d0742a969029d5291400305dc42739dcee5c57"
@@ -1667,7 +1811,7 @@
    "name": "data/images/porter-plainte.jpg",
    "mode": 33188,
    "mtime": 1780062720,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "1b350907d2f09ceccef857df3cfb4b982f120d82e8edda3fa8225481e7ddb025"
@@ -1676,7 +1820,7 @@
    "name": "data/images/fete-des-voisins-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794073994,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "a26599d6b4ff58f7d4f8e3ed46eb66b7e462b2382f0f772d04fb2378d5cc8420"
@@ -1685,7 +1829,7 @@
    "name": "data/images/flyer_fete_village_def_v3.png",
    "mode": 33188,
    "mtime": 1781703892,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "94dd5c56395fff924e5ee7cda459339aad4a8c546bf0d675d94b138538ef8bbd"
@@ -1694,7 +1838,7 @@
    "name": "data/images/vignette-cimetiere-oct2026.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794411893,
+   "atime": 1795688463,
    "uid": 100,
    "gid": 101,
    "sha256": "16582d34fc03aaf35f708eeeaee97e5a4a850f7b9a45a7edf08bc3b5245bf0cc"
@@ -1703,7 +1847,7 @@
    "name": "data/images/erip.jpg",
    "mode": 33188,
    "mtime": 1623746865,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "f6b2779082c758b4840fa98738d06abdfa655a52076701465d582b2e62bb78e7"
@@ -1712,7 +1856,7 @@
    "name": "data/images/2-5291.jpg",
    "mode": 33188,
    "mtime": 1780612266,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "23ef7a689b97c59299da11c09c60bc2035353da01fc844f7de35791108a8b751"
@@ -1721,7 +1865,7 @@
    "name": "data/images/lam-btp.jpg",
    "mode": 33188,
    "mtime": 1790073383,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "eeb5bfb38f46d0dcd43acf2688798a4f9e1ae08ec6bdc7cc65d9fdadbdb017d4"
@@ -1730,34 +1874,34 @@
    "name": "data/images/maiade-2026-09.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "1a217596219a781e8eccc9c6a60bca2294d95f3668d04513e5c46f2326f2ff4d"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-14-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770839,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "0638527e89bd348bafdf646ced9216500fa5e78add2ba7680f48b2f8519e212b"
+  },
+  {
    "name": "data/images/maiade-2026-04.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975202,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "8222f9e20c5bfc3a54f1b21a2909683919221f52939ca50a362381db62909c57"
   },
   {
-   "name": "data/images/805936917_1685057420290196_4756351671686396280_n-e8f7.jpg",
-   "mode": 33188,
-   "mtime": 1790082560,
-   "atime": 1794392100,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "1b55a436a10d9446de95a9a260d41977210c77cfc64a43ef553f0d42b8bd4134"
-  },
-  {
    "name": "data/images/otv-2583.jpg",
    "mode": 33188,
    "mtime": 1780062737,
-   "atime": 1793926334,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "7ccdf6c2693e86ce5bbd04951626edb2eaf5c05bea0f96b30e2354db23987093"
@@ -1766,7 +1910,7 @@
    "name": "data/images/paque2026-4ba1.png",
    "mode": 33188,
    "mtime": 1774973135,
-   "atime": 1793995554,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "3727d0779f908b8c3438d055c833b8d7722d304e67059519666a718fa03b8fea"
@@ -1775,7 +1919,7 @@
    "name": "data/images/tl-plomberie-flyer.png",
    "mode": 33188,
    "mtime": 1777470610,
-   "atime": 1793919600,
+   "atime": 1795731776,
    "uid": 100,
    "gid": 101,
    "sha256": "a310de463daa05f4d2a3e67fa82af9188b393a223848e81d8c9c74ed1ee99216"
@@ -1784,7 +1928,7 @@
    "name": "data/images/3.jpg",
    "mode": 33188,
    "mtime": 1775909599,
-   "atime": 1794354695,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "ed7375dc7e52b514a0773ad96ca2adc18efd51c807c82d0f7d06089a61b18e84"
@@ -1793,7 +1937,7 @@
    "name": "data/images/vigilancenoire-6e23.jpg",
    "mode": 33188,
    "mtime": 1784970715,
-   "atime": 1794349439,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "ab15d541b6749e53b2e25e1ff5b53875935c71b30064f9718405b6548e54e1ae"
@@ -1802,34 +1946,34 @@
    "name": "data/images/logosite-c89e.png",
    "mode": 33188,
    "mtime": 1774960590,
-   "atime": 1793975203,
+   "atime": 1795770839,
    "uid": 100,
    "gid": 101,
    "sha256": "d14adbb66ba8b80b0c47e8575f75130842aa62d2da0f12e2bea887ac4fc9aa46"
   },
   {
+   "name": "data/images/marche-solidaire-novembre-2026-01.jpg",
+   "mode": 33188,
+   "mtime": 1795267605,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "71601db05a66610d47626036c7c6cbab1c2b0ce283a228180c04f49fb217569c"
+  },
+  {
    "name": "data/images/maiade-2026-08-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "8ec1b8b0355dbf2449f7093a628c8d9349b8f12ed873174c826c8864bba4c6ae"
   },
   {
-   "name": "data/images/805936917_1685057420290196_4756351671686396280_n-f043.jpg",
-   "mode": 33188,
-   "mtime": 1790074798,
-   "atime": 1793975203,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "49e58576ca84ff13ebecf603edefbc1be913baf29ac57a57c68127ac17984bf6"
-  },
-  {
    "name": "data/images/fete-du-village-septembre-2026-04-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958562,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "3187f11435b66402d8b4b4c7741766c9b5a1d72961873220744b903f2e2d6871"
@@ -1838,7 +1982,7 @@
    "name": "data/images/travaux-novembre-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1793996632,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "3f020ca3727d177c4bb7b5c8f5abfd076134e4ce4dd5aaf21409af04e7da3587"
@@ -1847,16 +1991,34 @@
    "name": "data/images/travaux-novembre-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1793997166,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "6f66847b612d2e93dd9bc887d64e1278c482ebf5b89ab31dc9cd8cb25b6911f4"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-18-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "f2fa01769dc215698b8dbe64a89bf4f3dddca1ff09781597e97e9c6bc918cdef"
+  },
+  {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-12-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "558b81c618631deade8a16646d05789f87f6f95d26d3a1c3c39fa9c648bbb1e5"
+  },
+  {
    "name": "data/images/marche-et-vide-grenier-juin-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083225,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "482400246970412e20df8b50d76b82718afe22a064f86999d896ddce25c7591b"
@@ -1865,7 +2027,7 @@
    "name": "data/images/incendie_20260915-2991.png",
    "mode": 33188,
    "mtime": 1789430271,
-   "atime": 1794356310,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "2b4cb6bde5f5b61452131e3195ed3d0b273893609eb0212f2d94971f2d60ca2d"
@@ -1874,25 +2036,43 @@
    "name": "data/images/journee-citoyenne-mai-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "41bd570c690562be77593b970ee9a39673f84cfaa4b0ad5fe64946b6fa7af0ab"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-24-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "34e8e807e739227112c2c4cec4c7ba9a601d9574cdee997e9cedf1591b1089f9"
+  },
+  {
    "name": "data/images/march--noel2026.jpg",
    "mode": 33188,
    "mtime": 1784280893,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "89a5971c82a6e6c3d791ee4df0bd98bda39a6174551d0864681bc147c3098809"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-10-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "1a1f7cd288a22fd9115243290ab8c2efcdef472afadfeede4a0fe1a99fb4fead"
+  },
+  {
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794145006,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "dcf359e5e4c9d5a3813cfd43e81e1e2e6bcc607899b8160033ea49038a86e3d8"
@@ -1901,7 +2081,7 @@
    "name": "data/images/maiade-2026-06-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "715e56b7f29f070be8d3f8e6dc5b406cd32e2d8da5167028b6fc24fb226020ec"
@@ -1910,7 +2090,7 @@
    "name": "data/images/asso-2.jpg",
    "mode": 33188,
    "mtime": 1601561599,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "ffd547266e8bd1c9391e6370488f34dc2ee3a26a3a686cbbad795f246f651a8f"
@@ -1919,7 +2099,7 @@
    "name": "data/images/808451311_1685057510290187_6436875057053764089_n-6538.jpg",
    "mode": 33188,
    "mtime": 1790074311,
-   "atime": 1794354677,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "857d3ca55bbe5e516cf838c67ff9b75d4c05a68741bdac96f15f48ed1912f7e6"
@@ -1928,7 +2108,7 @@
    "name": "data/images/whatsapp-image-2026-07-27-at-16-00-55-0143.jpg",
    "mode": 33188,
    "mtime": 1785162324,
-   "atime": 1794354344,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "7f75b6cd39888a04804f630eca9391a48f5103d2124743970c8368325d163a09"
@@ -1937,7 +2117,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794076425,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "03a5d8af2fbf0a7a9caf90789d26fbc78efb43e64db4858b88f62bcb8fbdfc1d"
@@ -1946,16 +2126,25 @@
    "name": "data/images/soiree-dansante-septembre-2026-09-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794066040,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "d6e129645c05182fd364e67a0fd101f4b695fab948d0aa1eacfe65d0f26f3ae1"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-16-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "7e6937a5efdc5465383671865171cdbfab3fdda8bbacd00a9054ac50b88ae2f3"
+  },
+  {
    "name": "data/images/fete-du-village-septembre-2026-06.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793920699,
+   "atime": 1795705409,
    "uid": 100,
    "gid": 101,
    "sha256": "49f51e3663ad18b901a6e62074d9d5dcd781df8f0ec48897e9817b8fb2ab4cad"
@@ -1964,7 +2153,7 @@
    "name": "data/images/portrait-sandrine-pondarre.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794346326,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "52884b26299ba4cbb115c93648e43f6eb8da9db45dcbfbe41b122f80035211c6"
@@ -1973,7 +2162,7 @@
    "name": "data/images/logosite-4dcc.png",
    "mode": 33188,
    "mtime": 1775150718,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "d14adbb66ba8b80b0c47e8575f75130842aa62d2da0f12e2bea887ac4fc9aa46"
@@ -1982,7 +2171,7 @@
    "name": "data/images/odyssee2m.png",
    "mode": 33188,
    "mtime": 1777474551,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "7786755ec6be3228da3a4aa396b1da2a36260461d612cf986d84947af9e22122"
@@ -1991,7 +2180,7 @@
    "name": "data/images/noel2025-76ba.jpg",
    "mode": 33188,
    "mtime": 1774973127,
-   "atime": 1793995554,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "308cf0b18a1a3c2c6990cccce40db58c241d658d8af92c3780390439d6852b99"
@@ -2000,25 +2189,43 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-04-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "d9554db4c998799038ad21318adbb1a02939ec9bb3741e9f37b207cd05d3463f"
   },
   {
+   "name": "data/images/logo-baigneaux-mobile.png",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770042,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "f3e078af80173c7931671f14d267c1306a79dd9c9e52f7aa852d475e46d72930"
+  },
+  {
    "name": "data/images/marche-et-vide-grenier-juin-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793953707,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "777728032d6bf3523abc2e026827f2ccc42fc605d52d4dab14f253499bfa601c"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-20-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "1764430e3df4d8e0d58be82e661433b218eeea74af53a0aa2cb7935944b5f97f"
+  },
+  {
    "name": "data/images/logosite-72f6.png",
    "mode": 33188,
    "mtime": 1774970759,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "f8a35d3df4fd1a00a52f12cc135ce92337b0b076a1d8f32409b30b120cc8d23c"
@@ -2027,34 +2234,34 @@
    "name": "data/images/---consulter-80e7.jpg",
    "mode": 33188,
    "mtime": 1588086815,
-   "atime": 1794411216,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "c9fd300d01909ad54e5f34a047aa162cca3b4dd7305db3841314bf129351a58d"
   },
   {
-   "name": "data/images/marche-novembre-bleu-2026-6e11.jpg",
+   "name": "data/images/spectacle-noel-2026-m.jpg",
    "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1793995554,
+   "mtime": 1795264288,
+   "atime": 1795705093,
    "uid": 100,
    "gid": 101,
-   "sha256": "f0601ad707ba31c6ee61aabd07d8bb02c654af7b6b7b732d584d031d1f6c1398"
+   "sha256": "88329f9ba529798211b054cd75be80ce0de1f5a79e97bcf34d6b4307e8ec980f"
   },
   {
-   "name": "data/images/benediction-tombes-2026-6315.jpg",
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-13.jpg",
    "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1794408780,
+   "mtime": 1795264288,
+   "atime": 1795705391,
    "uid": 100,
    "gid": 101,
-   "sha256": "d617f88517f276ec90718de772080cf27677063104000bbbcb789bd10d11910b"
+   "sha256": "9c8e1a7758f1cf9c790c27ab8040d6713b0a80f2316c467363686f065cacafab"
   },
   {
    "name": "data/images/marche-et-vide-grenier-juin-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "e63097f11aae56e5d146ccc5c66d1a07f3d977374e204f565dac29dcfb2ae183"
@@ -2063,7 +2270,7 @@
    "name": "data/images/moulin-5e5b.jpg",
    "mode": 33188,
    "mtime": 1599749846,
-   "atime": 1794353603,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "84dc933cff5c8418dfcd856d8dd81513e08ccff7ab749ec7f1f565067a157803"
@@ -2072,16 +2279,25 @@
    "name": "data/images/donna-libera-1.jpg",
    "mode": 33188,
    "mtime": 1776764980,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "24927a3e632f7d7cd7a53420641b40f34686826699a8a1d3c283bc76878b911b"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-01.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705377,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "20bdc9d5f52db4266ef9ebf50a26260e201a004c2e18b9a0d6cf196a8ac49444"
+  },
+  {
    "name": "data/images/cu.jpg",
    "mode": 33188,
    "mtime": 1599578331,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "c9c001430deec50cc987dba86f0191c1de2ee0efde165add72250cee0c00fbfe"
@@ -2090,7 +2306,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-08.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "6c22ba3af3233797815d9cb60a40348fc5fd9f768239ecfabd9129169df8551a"
@@ -2099,16 +2315,25 @@
    "name": "data/images/emploi-jeunes-1-3bcb.jpg",
    "mode": 33188,
    "mtime": 1613050800,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "dfebc22ad8741e5e8b77fccc57499c0dafc084c432afc20f3d557128c95bc645"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-11-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "c81aa940db5c90d5f68a6e0fb5cd75f49e3b0d7e6adf2f638a4427dff3e642d9"
+  },
+  {
    "name": "data/images/salle-fetes-d002.png",
    "mode": 33188,
    "mtime": 1606383500,
-   "atime": 1794284287,
+   "atime": 1795709191,
    "uid": 100,
    "gid": 101,
    "sha256": "7b376f5dbab85aa4da2edc68f661c9254390a9fb0175750b9830d45ca848f92e"
@@ -2117,7 +2342,7 @@
    "name": "data/images/fresq4.jpg",
    "mode": 33188,
    "mtime": 1782242894,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "44dd63d49a3452652e1810add076092468aada790a1f7dfe1803019727c8c546"
@@ -2126,7 +2351,7 @@
    "name": "data/images/2-b656.jpg",
    "mode": 33188,
    "mtime": 1782911024,
-   "atime": 1794351272,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "6dc8cbb4f1853406f567dec0122d34906fad5a49982d31b7b87c5ae3625cceed"
@@ -2135,7 +2360,7 @@
    "name": "data/images/logosite-11ba.png",
    "mode": 33188,
    "mtime": 1775150915,
-   "atime": 1794358332,
+   "atime": 1795708431,
    "uid": 100,
    "gid": 101,
    "sha256": "118ce2434610943e48f296d94a255e761e04b143bc1832b9f673b00c198d505e"
@@ -2144,7 +2369,7 @@
    "name": "data/images/989-baigneaux-ecoles-mairie-fb15.jpg",
    "mode": 33188,
    "mtime": 1776762407,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "9a810bb09b577a08c9847a5e3fea529189daed672febdea20a977d67b4eb2c1f"
@@ -2153,7 +2378,7 @@
    "name": "data/images/fete-du-village-septembre-2026-07.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794233167,
+   "atime": 1795705411,
    "uid": 100,
    "gid": 101,
    "sha256": "775be1b285d425800fe0d6bef97c3a151fbf9abb1a9c7d88ac21dfac0de26de6"
@@ -2162,7 +2387,7 @@
    "name": "data/images/prefecture.jpg",
    "mode": 33188,
    "mtime": 1597052500,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "0831f3d7051fdf5d78c615b94f3683de80ef916a847511f811226a37a58dd93e"
@@ -2171,7 +2396,7 @@
    "name": "data/images/1-ce5a.jpg",
    "mode": 33188,
    "mtime": 1789430493,
-   "atime": 1793975203,
+   "atime": 1795714632,
    "uid": 100,
    "gid": 101,
    "sha256": "3f76baf06c925a0d5ec6e7d2b904dde5ecceed7c7162e3cea83d28ff4db59bd7"
@@ -2180,7 +2405,7 @@
    "name": "data/images/pole-territorial-coeur-entre-deux-mers-vertical-300x221-9be8.jpg",
    "mode": 33188,
    "mtime": 1599749101,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "b4f2e78019fc11995ce6827131c97f2bdde813c3b65ff30cc11409f1792e0cca"
@@ -2189,7 +2414,7 @@
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05--1--6042.jpg",
    "mode": 33188,
    "mtime": 1792242059,
-   "atime": 1794339506,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "d0b525478b11e9ff5f7b05556d71c5561c530a452eda533a635202acac05466a"
@@ -2198,7 +2423,7 @@
    "name": "data/images/arretechasse25072026.png",
    "mode": 33188,
    "mtime": 1785055312,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "4b9b3c18bc2b4dc891897f273b9df3827367503bfec4039004e178450608db45"
@@ -2207,7 +2432,7 @@
    "name": "data/images/msptargon.png",
    "mode": 33188,
    "mtime": 1777630545,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "b1e0656a7516384572efc817c996b57c564b75b46148708c01f39110136197fd"
@@ -2216,16 +2441,25 @@
    "name": "data/images/paque2026-ef54.png",
    "mode": 33188,
    "mtime": 1774972982,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "b62b06f69da0270a1a1f20aa173205f95a4b4c91b95edbc46ff0ada6ef08ab87"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-02.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705379,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "c91fa05d65d37d911d99dfc58fc8d50f8f368b2221c53c97e926c330a40437f8"
+  },
+  {
    "name": "data/images/marche-et-vide-grenier-juin-2026-11.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "10304912133ace029a5194877112ed75aa7c794390a5d39a71655ea454c1439c"
@@ -2234,7 +2468,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-08.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "f162d47382a20b6baa16d1dc0ae05c1acfdd6b49d0683201cd586aaa3948ebc5"
@@ -2243,16 +2477,25 @@
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05.jpg",
    "mode": 33188,
    "mtime": 1792242085,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "73d06bb0425476cab9c5007c1bcb6cf8132aec96e35298f6a53adeda30cd9627"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-17-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770840,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "cb228d2ac38aeb81d861a24914354a0586feed0dcfcaba84b62fbf92a1ac4764"
+  },
+  {
    "name": "data/images/emploi.png",
    "mode": 33188,
    "mtime": 1779117887,
-   "atime": 1794404737,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "15218d99667822be646a0dc63acdeeb3445f34d8374a81dfd2a7525e60a81531"
@@ -2261,7 +2504,7 @@
    "name": "data/images/multi-accueil-1983.png",
    "mode": 33188,
    "mtime": 1587648987,
-   "atime": 1794356629,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "bca52a467dfa4ddac89423b7c0f452d915b0a8cb82661fcd951e58bee134ba89"
@@ -2270,7 +2513,7 @@
    "name": "data/images/enfants-cb4c.jpg",
    "mode": 33188,
    "mtime": 1606388871,
-   "atime": 1794352328,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "d8f231c21425e123d29e616f20854eddf08dd6509ab23a6e2db65535ebd314c8"
@@ -2279,7 +2522,7 @@
    "name": "data/images/portrait-pascale-cruchon.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794347427,
+   "atime": 1795688466,
    "uid": 100,
    "gid": 101,
    "sha256": "06b66f60135f8909ed8fb254eb0e57ab2fe65d031a79ac394a3ec0c3aeac2dca"
@@ -2288,7 +2531,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-09.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "16029c9cd41a7e9cc497f9227e042e3512445df8317bc7485f319729b35f2ed1"
@@ -2297,7 +2540,7 @@
    "name": "data/images/emploi-jeunes-2-17f9.jpg",
    "mode": 33188,
    "mtime": 1613050794,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "7cc47d3c81a74e0c6b8149c5f3e1fd6e6b3f2963ebfebc4905f3c12aeee58ec9"
@@ -2306,7 +2549,7 @@
    "name": "data/images/fete2025-e74d.jpg",
    "mode": 33188,
    "mtime": 1774973216,
-   "atime": 1794256813,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "f9a72e82f9db79fdfaf4864430061b3b1b1c512f8f3318974d43eee73aaa2b4e"
@@ -2315,7 +2558,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "64d3d97b6c135cb25e84fcb45d75deef23620c0ac67188763a671c67d7116e78"
@@ -2324,25 +2567,16 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "6f234d8313b89d4539c5b95e33dd0451c9ebcdff2464881317a5b6e9f70b2deb"
   },
   {
-   "name": "data/images/805936917_1685057420290196_4756351671686396280_n-d618.jpg",
-   "mode": 33188,
-   "mtime": 1790082532,
-   "atime": 1793975203,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "49e58576ca84ff13ebecf603edefbc1be913baf29ac57a57c68127ac17984bf6"
-  },
-  {
    "name": "data/images/bouton_annuaire_des_service.jpg",
    "mode": 33188,
    "mtime": 1607607594,
-   "atime": 1793966046,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "92f6fe3ab212cef2c254ef39d1988ed6752bd0346694a7914c3a768f5fed0df3"
@@ -2351,25 +2585,16 @@
    "name": "data/images/marche-producteur-7-juin-2026-c700.jpg",
    "mode": 33188,
    "mtime": 1775824175,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "af37729e96933abc2542e6f3bbdb974072491979463789fe9591d35321356e07"
   },
   {
-   "name": "data/images/vignette-fete-village-2026.jpg",
-   "mode": 33188,
-   "mtime": 1793979654,
-   "atime": 1794411902,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "f362cca6489ca5055f2c282a4a8cb8aa9cae56f7e9ac1646224f976a19d38881"
-  },
-  {
    "name": "data/images/jeunes-fb6f.jpg",
    "mode": 33188,
    "mtime": 1587475241,
-   "atime": 1793975203,
+   "atime": 1795689423,
    "uid": 100,
    "gid": 101,
    "sha256": "6e7571ec329b113fcff2f362f4da9a43f20b6f4b5e59f0e09df17e7eccfe2c05"
@@ -2378,7 +2603,7 @@
    "name": "data/images/11nov-c529.jpg",
    "mode": 33188,
    "mtime": 1774973161,
-   "atime": 1793995554,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "ffe909444927dd25bd9e33d4932da8051e76299e5df238355b05c680a9d5084c"
@@ -2387,7 +2612,7 @@
    "name": "data/images/fete-des-voisins-2026-04.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "58796b07ed9731d04785823f24d988e87e6575808710c2d6fdeada3154c2cbfb"
@@ -2396,7 +2621,7 @@
    "name": "data/images/flyer_noel_2026.png",
    "mode": 33188,
    "mtime": 1792176861,
-   "atime": 1793975203,
+   "atime": 1795770840,
    "uid": 100,
    "gid": 101,
    "sha256": "7ab92406c836dc0b9c30aace7363e2964245c035d6e89d7c544c52f802d55aee"
@@ -2405,16 +2630,34 @@
    "name": "data/images/recensement-militaire-ff87.jpg",
    "mode": 33188,
    "mtime": 1587456503,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "5cbc1181993f0e38e4ce1643bbf7938f19a43c9b0d3da2ce5f204b440e59a55c"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-13-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770841,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "1166362e3f6e114f96765adf33455c1a27a676413694df6ebbef33bda3f08be8"
+  },
+  {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-03.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705380,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "18d0908289b045c2acf3cbb74fd7aae4c2ab10ec77884ecf81ca38aabefe2c1b"
+  },
+  {
    "name": "data/images/arrete_circulation_20261006.png",
    "mode": 33188,
    "mtime": 1790582397,
-   "atime": 1794325185,
+   "atime": 1795705328,
    "uid": 100,
    "gid": 101,
    "sha256": "6c4b7881da4c223b44bd24af47bcfda10012feede69f5612c1961a1e6622877e"
@@ -2423,7 +2666,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-09.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795714847,
    "uid": 100,
    "gid": 101,
    "sha256": "8d9b0bc4ead102c036270e6966d8f2bb064a7e848ac061b503b5cd0207007ff4"
@@ -2432,7 +2675,7 @@
    "name": "data/images/fete-du-village-septembre-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958561,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "b1029ff0c2cf9315379639e7ca71d60c8df63ec715102ae58e602fe1a5eade8e"
@@ -2441,7 +2684,7 @@
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05--1-.jpg",
    "mode": 33188,
    "mtime": 1792242059,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "582cf9fc4191efdac7ccff9d9ef7e889fb6290c22cba538446ca1349c2e89868"
@@ -2450,7 +2693,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794076426,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "99a279cedb5d9813fd44537699b2e15ece25f44f208e974228c7216f111b866b"
@@ -2459,7 +2702,7 @@
    "name": "data/images/2-fe0d.jpg",
    "mode": 33188,
    "mtime": 1789430525,
-   "atime": 1794358923,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "e7d33ba901cca0bd800b9828b7cf663ca13c76fac988702cbd4ec03e96891b59"
@@ -2468,7 +2711,7 @@
    "name": "data/images/logosite-a130.png",
    "mode": 33188,
    "mtime": 1774970753,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "f8a35d3df4fd1a00a52f12cc135ce92337b0b076a1d8f32409b30b120cc8d23c"
@@ -2477,7 +2720,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-07-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "ed18490106bc289065c818cffffcdfdb33f1f39a311251b6be6f2bcdfcb4069a"
@@ -2486,7 +2729,7 @@
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-56--7-.jpg",
    "mode": 33188,
    "mtime": 1774912226,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "c4ec69c3d865e7b1f6fb25130c9ee8ec1a0019e49aea1b4c93a057123befeaa8"
@@ -2495,7 +2738,7 @@
    "name": "data/images/jeunes.jpg",
    "mode": 33188,
    "mtime": 1587475225,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "d17a827c77f96d644c55748eabfbe642dd42cb0a53b2ec5cf144933a2fc2a9d5"
@@ -2504,7 +2747,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-04.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "baa12bcc647a6aa6bb1074840970962e665be973cd96923d3b530a7c848c4e58"
@@ -2513,7 +2756,7 @@
    "name": "data/images/fete-des-voisins-2026-05.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "372c213d3db623513429b385a93bfe7cc9967c834e44ff06268b58ea558e3e6a"
@@ -2522,7 +2765,7 @@
    "name": "data/images/maiade-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "7b8bbe4ddbcaeda28539c8d056065a16a03a9b7596c7552ff1895c7304d4fb7e"
@@ -2531,7 +2774,7 @@
    "name": "data/images/fete-des-voisins-2026-06.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795741756,
    "uid": 100,
    "gid": 101,
    "sha256": "6d6d7dc15d4c0c57a65dcffaf3c2cf450ad1766ef74cefbe703961fcbb4b6fc7"
@@ -2540,7 +2783,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-06.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795690117,
    "uid": 100,
    "gid": 101,
    "sha256": "cc02cb37e98f66acb71f00e2c66e2a1a6a6743367b94953905fb9b9ed47e1bc4"
@@ -2549,7 +2792,7 @@
    "name": "data/images/ptisoiree.png",
    "mode": 33188,
    "mtime": 1790255212,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "ce338e3a46917c9c3fd54d4b50e7d776635e1d2377bd665871b0ce9766c7918f"
@@ -2558,7 +2801,7 @@
    "name": "data/images/portrait-adrien-wintringer.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794343877,
+   "atime": 1795688466,
    "uid": 100,
    "gid": 101,
    "sha256": "a3688d513196137ba1be14282e87799205c7c743bd80ea0420bb275d4f5d0d0e"
@@ -2567,7 +2810,7 @@
    "name": "data/images/1-120b.jpg",
    "mode": 33188,
    "mtime": 1782911006,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "b38a14685d2c8f98d6c11019d38663bb71e644ea4d73deca54107b50467c4d50"
@@ -2576,7 +2819,7 @@
    "name": "data/images/fresq1-c2f5.jpg",
    "mode": 33188,
    "mtime": 1782242939,
-   "atime": 1794291053,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "852e790c17bde96b5bf65a671edbcf5998b502cbf636d5702aac73ff5e131778"
@@ -2585,7 +2828,7 @@
    "name": "data/images/menu_oct2026.png",
    "mode": 33188,
    "mtime": 1788689609,
-   "atime": 1794341771,
+   "atime": 1795700805,
    "uid": 100,
    "gid": 101,
    "sha256": "084b86b5356255eeb96d1eb240595f41d23ca1b9fe116ec20451a0a789e113ef"
@@ -2594,7 +2837,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-04-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794076426,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "1383879dad23eb80d427c65deb917bcc43c317231641c3ba969994b32867edab"
@@ -2603,7 +2846,7 @@
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05--2--f8fc.jpg",
    "mode": 33188,
    "mtime": 1792242068,
-   "atime": 1794350091,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "1ce4089d081353049d355d146ecfa79004514070bc643d7bc7ff9bf22414d794"
@@ -2612,7 +2855,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "0817a44d2a3971b8bef4bfdaf2d59767206369989b7ced5d3f75dfdc2032549f"
@@ -2621,16 +2864,34 @@
    "name": "data/images/permanence-france-service-targon-3720.jpg",
    "mode": 33188,
    "mtime": 1776766281,
-   "atime": 1794412295,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "a365aa6cbaa3747e89f2f66e38b1054883c2913a25e0e4d8faecd8646c66814e"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-20.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705398,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "c2ad16e0e5d5858e1e0d0e0f6e00e087e66c8a78dfe187e3a8b4d5366e18747c"
+  },
+  {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-09-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770841,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "bea18ab0b472be20c67a88e50af70c48efc48246d4139c89f0b0176fa25ff90d"
+  },
+  {
    "name": "data/images/formalit---administrative.jpg",
    "mode": 33188,
    "mtime": 1606382775,
-   "atime": 1794179893,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "85746649f052706d9689f15ab718cb320667dbadb55cc082ea1c99f3ece790ea"
@@ -2639,7 +2900,7 @@
    "name": "data/images/2.jpg",
    "mode": 33188,
    "mtime": 1775909592,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "595bfeb8d134c4b8017e66d9672864163681c80796fd5fe8071e11c090fb714d"
@@ -2648,7 +2909,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-05-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "77de53c908359b30bf55d582a61b6e68644eca5ec941a007ba55359d4c7b5bd6"
@@ -2657,7 +2918,7 @@
    "name": "data/images/808451311_1685057510290187_6436875057053764089_n-fb0b.jpg",
    "mode": 33188,
    "mtime": 1790074301,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "46242b6a3c4ab0ecef4d8c007203b6eec99fb5f5e94e21db66f8947b1a0bfe80"
@@ -2666,7 +2927,7 @@
    "name": "data/images/1-550b.jpg",
    "mode": 33188,
    "mtime": 1780612113,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "cf8ec05ab87a23d37e8d2500c202199fc7ab4e967682b0c3c9de6a3b78affc4d"
@@ -2675,16 +2936,25 @@
    "name": "data/images/permis-de-construire.jpg",
    "mode": 33188,
    "mtime": 1599746269,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "3fd3d5d1d63c1a2adcb8edf10d4894cc18b54d1eeffd327fe8184f57d474cf12"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-06-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770841,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "31c50b7e8846c34faddd7e033eca2938d66ae529d98811166d9d753081b26882"
+  },
+  {
    "name": "data/images/photo_bourg-3cb7.jpg",
    "mode": 33188,
    "mtime": 1775046920,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "7fb32cee1202eaef76ac387ca9a3f911540090045c7f7195cc1d9895dc9f22ad"
@@ -2693,7 +2963,7 @@
    "name": "data/images/noel2025.jpg",
    "mode": 33188,
    "mtime": 1774972991,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "1d4b4ae1622cf1de760d7cf26cbf41bb0077152c21828d8f5cb2a7c1f4deead3"
@@ -2702,25 +2972,16 @@
    "name": "data/images/805936917_1685057420290196_4756351671686396280_n-de8f.jpg",
    "mode": 33188,
    "mtime": 1790074274,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "49e58576ca84ff13ebecf603edefbc1be913baf29ac57a57c68127ac17984bf6"
   },
   {
-   "name": "data/images/805936917_1685057420290196_4756351671686396280_n-0263.jpg",
-   "mode": 33188,
-   "mtime": 1790074798,
-   "atime": 1793995554,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "780c355406c8f07ac334df98e2d0847a1d7576fd3110e15fb55000a3e419b971"
-  },
-  {
    "name": "data/images/creche-1019.jpg",
    "mode": 33188,
    "mtime": 1606386442,
-   "atime": 1794359182,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "f241130022fb489448041afff53399237ff450f13cdc5f89fcf93fbae2603f2d"
@@ -2729,7 +2990,7 @@
    "name": "data/images/travaux-novembre-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1793997167,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "b151fb95079eb62f11ab3d76223a1b25619b314c6993366d9f00e85f7d9888e6"
@@ -2738,7 +2999,7 @@
    "name": "data/images/otv-a8de.png",
    "mode": 33188,
    "mtime": 1780143668,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "97b8631f4b5b2a2d19fd3cc0a598988374de721e6fa3afa6ce147ee89a8214c3"
@@ -2747,7 +3008,7 @@
    "name": "data/images/fete-des-voisins-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "7aa90ba58e60122f0e4c1ff84313eafc55306f340cc14fea3b1fe638f0b9f675"
@@ -2756,7 +3017,7 @@
    "name": "data/images/fin1.jpg",
    "mode": 33188,
    "mtime": 1784668408,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "00910a30a10f64bf501639ba9824074e3f7a864dd4e62d19ad95d45f46ac48f5"
@@ -2765,7 +3026,7 @@
    "name": "data/images/vignette-marche-producteurs-sept2026.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794411872,
+   "atime": 1795690811,
    "uid": 100,
    "gid": 101,
    "sha256": "77fc951faf2125170f386c71e78d9ce8e0115b922aee065c0b210eac63e65eee"
@@ -2774,7 +3035,7 @@
    "name": "data/images/1-66f1.jpg",
    "mode": 33188,
    "mtime": 1784279965,
-   "atime": 1794352826,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "5a41077bf1c977159bf9576d87f54724a41984508aaae2f2d5b2f05d9deb684f"
@@ -2783,7 +3044,7 @@
    "name": "data/images/icone-conseil.svg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794411842,
+   "atime": 1795690779,
    "uid": 100,
    "gid": 101,
    "sha256": "9a9a5d0a9511067c5ce6db63cfd55bf4681864f9d4b4cacc51d8c59ed56bf706"
@@ -2792,7 +3053,7 @@
    "name": "data/images/servicespublics33-cc3a.png",
    "mode": 33188,
    "mtime": 1569423123,
-   "atime": 1794179895,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "17da044221f485d681324ffd2fd65753a4a0e850bc136707a059bfbb02d3b19a"
@@ -2801,7 +3062,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "fc7740fa2d1acb0c72afa97ae45614d382fbb16e6cfad5e50828e427e0722598"
@@ -2810,7 +3071,7 @@
    "name": "data/images/randogps-430e.png",
    "mode": 33188,
    "mtime": 1600182162,
-   "atime": 1794359325,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "eec5d3e7696be11b79dc8c8db56a29e3768ba6c662410d48e27b155d4bbc9313"
@@ -2819,7 +3080,7 @@
    "name": "data/images/commission-8a36.jpg",
    "mode": 33188,
    "mtime": 1603206171,
-   "atime": 1794358854,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "295f18a8fbe5731adfd61a3fb6833e3c44d6df413885e0698b93013df6e3d5b0"
@@ -2828,7 +3089,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "c14e941ab09963cd79092e86f4545d93ec986b5846a1357349c06f3b2c818af6"
@@ -2837,7 +3098,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-07-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "c5f925f5651712b330434df89e8fb2c39213b38e374772d1fc35bed241d3959d"
@@ -2846,7 +3107,7 @@
    "name": "data/images/assistante-2.jpg",
    "mode": 33188,
    "mtime": 1587631674,
-   "atime": 1794356981,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "bf968aacffee1efb019ba9c0d73462ecce02cc3a562bf0b17f5b655a45b4b639"
@@ -2855,7 +3116,7 @@
    "name": "data/images/salle-fetes.png",
    "mode": 33188,
    "mtime": 1606383437,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "a3fbb19c291f833663b58062bb98e7a7b735253722d2d4913315436edb141f59"
@@ -2864,7 +3125,7 @@
    "name": "data/images/fete-du-village-septembre-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795705405,
    "uid": 100,
    "gid": 101,
    "sha256": "3db9f9a4696076929827aab419999df463321159aea820c1ad13efaf07d37bc3"
@@ -2873,7 +3134,7 @@
    "name": "data/images/whatsapp-image-2026-07-15-at-11-30-36-d041.jpg",
    "mode": 33188,
    "mtime": 1784279997,
-   "atime": 1794344379,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "5c6fed636e69ba7ade468adcaf0d2cf9718d8ce4d21d8024a43230599f1926d8"
@@ -2882,7 +3143,7 @@
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-56--2-.jpg",
    "mode": 33188,
    "mtime": 1774912490,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "6bfd3824398237951b496455f48b3ba81f0088407c06ea183292f2d05bfe99ad"
@@ -2891,7 +3152,7 @@
    "name": "data/images/sch--ma-ads-okjpg_li-4ea0.jpg",
    "mode": 33188,
    "mtime": 1598263001,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "9c27f4788385cd093fae2c8873db9534633a7d36025aa90431bfdc8bdbc3e6d8"
@@ -2900,7 +3161,7 @@
    "name": "data/images/icone-lecteur-puce.svg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794411850,
+   "atime": 1795690782,
    "uid": 100,
    "gid": 101,
    "sha256": "839551e690cfea288c762d30b3a8706120d19166b02ab0d5cea3b17c1631013b"
@@ -2909,7 +3170,7 @@
    "name": "data/images/enfants.jpg",
    "mode": 33188,
    "mtime": 1587631053,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "eb788fb40b68deb95336e3a9ef9e16fb19d6e861ff3a53e02d47bf12069e6579"
@@ -2918,7 +3179,7 @@
    "name": "data/images/fin2.jpg",
    "mode": 33188,
    "mtime": 1784668413,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "1003eb89efa227ead618e25512d745880ea4bb364ef5dc4b4b7bfc50864504df"
@@ -2927,7 +3188,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-04.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "d42288f6cc64e86b26d3ef4f0ea303ba3b8b43e14beb98d64d3378f760f0db25"
@@ -2936,7 +3197,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-06.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "8ecec1d0af20a2f6b91ed7bac7b2e53ea1be8289b1fedb03d614034ab0a04376"
@@ -2945,7 +3206,7 @@
    "name": "data/images/relais-69fe.png",
    "mode": 33188,
    "mtime": 1776890517,
-   "atime": 1794343129,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "9f7e73262805f088b383ab6971c0e93b991ea140eec7baf740ecedec2c58c791"
@@ -2954,7 +3215,7 @@
    "name": "data/images/fete-du-village-septembre-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795705406,
    "uid": 100,
    "gid": 101,
    "sha256": "2891a13514ae6377b8f5e925f53c7f2205a470c6b173560bc5799d6744c784d0"
@@ -2963,7 +3224,7 @@
    "name": "data/images/807921565_1685057473623524_8848922194024161758_n-0ba5.jpg",
    "mode": 33188,
    "mtime": 1790074289,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "8003b45395fd647e06be651b441c9b6d32bc6b333baf83d8117fb3072874040d"
@@ -2972,7 +3233,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-08.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "f65ab3bbd91f0b6f2483621eaff4ce49dd1ca3977a12e5d53ffa92912f0b4137"
@@ -2981,7 +3242,7 @@
    "name": "data/images/mission-locale-15-avril-fe67.jpg",
    "mode": 33188,
    "mtime": 1618477195,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "bbf8189b37a7d1264b0b061c60cac823224c0fc3114e848f428d90bc2d4f4582"
@@ -2990,7 +3251,7 @@
    "name": "data/images/lam-btp-dd5d.jpg",
    "mode": 33188,
    "mtime": 1790073383,
-   "atime": 1793953459,
+   "atime": 1795731776,
    "uid": 100,
    "gid": 101,
    "sha256": "01d2e07c2f74116e8e99b95bad5660d1d5d2f6a935c00944d799794da402eff2"
@@ -2999,7 +3260,7 @@
    "name": "data/images/logosite.png",
    "mode": 33188,
    "mtime": 1774960549,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "d14adbb66ba8b80b0c47e8575f75130842aa62d2da0f12e2bea887ac4fc9aa46"
@@ -3008,7 +3269,7 @@
    "name": "data/images/march--noel2026-fd05.jpg",
    "mode": 33188,
    "mtime": 1784280893,
-   "atime": 1794260736,
+   "atime": 1795770046,
    "uid": 100,
    "gid": 101,
    "sha256": "ba74c986c3664c4c0c8ea533f2fad792a9d7fede6d7e47cb00e35c1a3582f6da"
@@ -3017,7 +3278,7 @@
    "name": "data/images/fresq1.jpg",
    "mode": 33188,
    "mtime": 1782242861,
-   "atime": 1793975204,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "a31b74d807e6ffe5106882684471e4acb2cdc951be322ae78ead03b336d04b6c"
@@ -3026,7 +3287,7 @@
    "name": "data/images/maiade-2026-13-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770841,
    "uid": 100,
    "gid": 101,
    "sha256": "257786f50035b222093136d19f3e01b42004ed6bab31935a47152342c774e400"
@@ -3035,7 +3296,7 @@
    "name": "data/images/maiade-2026-11.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795756980,
    "uid": 100,
    "gid": 101,
    "sha256": "b506b905900691b6e6c0e1b9e3d2de7ccbbbf6a987f97f80c18c50cda48ea65a"
@@ -3044,7 +3305,7 @@
    "name": "data/images/donna-libera-1-aac4.jpg",
    "mode": 33188,
    "mtime": 1776764992,
-   "atime": 1793953458,
+   "atime": 1795731776,
    "uid": 100,
    "gid": 101,
    "sha256": "0cdfb3cdcb853db39ed56d4bc2676114e86030ca6ebf8b049c68e4f27fb33db3"
@@ -3053,7 +3314,7 @@
    "name": "data/images/maiade-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "5eca8950c6d279a1181d4bca427e33559591ed3212b5d4ea776155f9ca0625a4"
@@ -3062,25 +3323,16 @@
    "name": "data/images/mission-locale.jpg",
    "mode": 33188,
    "mtime": 1587478413,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "8c945e7bd8ee1609e03e1a427987816190be42479a4cdd7216c7a568db5897fb"
   },
   {
-   "name": "data/images/marche-novembre-bleu-2026-2573.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1794413391,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "384625d8f03c712dc433150eeef285dd20514fc059e1f2092f38a3db62f59cf8"
-  },
-  {
    "name": "data/images/cg.png",
    "mode": 33188,
    "mtime": 1774911339,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "42ed4cfc7478f8f8f6c190eaca99ff6a2e577e329cf9bc118eccfdf397887624"
@@ -3089,7 +3341,7 @@
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05--3-.jpg",
    "mode": 33188,
    "mtime": 1792242077,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "f4ac5b1c8b48f53fcd1d73bdf9355d4255200d1270a092fe72141b6a7a65f522"
@@ -3098,7 +3350,7 @@
    "name": "data/images/emploi-jeunes-2-8843.jpg",
    "mode": 33188,
    "mtime": 1613050879,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "facd8b1cf04f8160713f9da11dc9893b03699056a9143d51ef344dbb3809c4fb"
@@ -3107,7 +3359,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-08-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "4cd557d0ab02d4b6c139109ef0ee3e47deeb10ab91f2d6d6349474e527e3ef6f"
@@ -3116,7 +3368,7 @@
    "name": "data/images/11nov.jpg",
    "mode": 33188,
    "mtime": 1774973161,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "b015c900770b77a7051e56c7a53956fbb1f4bb8e234fc8d92c6e7b5d3453807c"
@@ -3125,7 +3377,7 @@
    "name": "data/images/logosite-9436.png",
    "mode": 33188,
    "mtime": 1774960549,
-   "atime": 1794273122,
+   "atime": 1795709191,
    "uid": 100,
    "gid": 101,
    "sha256": "9f495d3e918857bba37e5964caed23cd67a53178605db38a8d84e80efcc3a5d3"
@@ -3134,16 +3386,25 @@
    "name": "data/images/fete-du-village-septembre-2026-07-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958561,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "eb5a4557fc9aa39b5117337a6a6c73636abe5e96a2b397250fc7123fee9c54e7"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-06.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705383,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "2c2a02bc758f632227f4d53b34b86379182a1ff9dbb8317521a3ea0b873cb5be"
+  },
+  {
    "name": "data/images/passeport.jpg",
    "mode": 33188,
    "mtime": 1587048428,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "6127240fb729d577f7bf31d9c35933ae53a8bd80019c89e37782f8f87fc76234"
@@ -3152,7 +3413,7 @@
    "name": "data/images/moustique-tigre-aac7.png",
    "mode": 33188,
    "mtime": 1780503087,
-   "atime": 1794355715,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "e24ce8d4dcfd9a9648d6f441fdf886d3c2fb698e2cfba14e5d160672f43f39a6"
@@ -3161,7 +3422,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-07.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975204,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "26def63a88cd89979373cde4e3a55a3a692f4b587d0d329feab94511a07c96dc"
@@ -3170,7 +3431,7 @@
    "name": "data/images/807921565_1685057473623524_8848922194024161758_n-f3c5.jpg",
    "mode": 33188,
    "mtime": 1790074290,
-   "atime": 1794352853,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "6d309d00129e61ed02272c760ceb2139788204cfdcda013b5eed6b28a0519ad6"
@@ -3179,16 +3440,25 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-05.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "80bbf1cbaea543e7e7b181c36256109fb22120c7298ad3cbd91e5d1b89b89921"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-07-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770842,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "cfed889a8daff9f729494d23ebd084bb9d11bd7cc4b9352a2f1b25cd6e7918bb"
+  },
+  {
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-05.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "c9795206fac2a3a5e87dab70df0d705f727be23a1cf02da8f8679df4225dfafb"
@@ -3197,7 +3467,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "bde0078ee5a632c3b5ed61fa918256ccc78afeffde003369112e0b70c0478e44"
@@ -3206,7 +3476,7 @@
    "name": "data/images/maiade-2026-12.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "e4c0401878eb6ed6d27a7e1068580556ce3a8fa4c703fe283c16bba56ad1d688"
@@ -3215,7 +3485,7 @@
    "name": "data/images/whatsapp-image-2026-01-11-at-09-58-57--2-.jpg",
    "mode": 33188,
    "mtime": 1774911320,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "eb2e8a33aca7f116d867338413f546d736194b0081978ead7ba6f1b5cc41985c"
@@ -3224,7 +3494,7 @@
    "name": "data/images/fete-des-voisins-2026-05-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794073994,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "c6a614853ef8f62486956777fbe28caa111fc4a17b675bede66fb158ece712d9"
@@ -3233,7 +3503,7 @@
    "name": "data/images/fresq2.jpg",
    "mode": 33188,
    "mtime": 1782242877,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "2b4c171a3db39caf01c51e3b7c74fb0ef71c56a1d4b36c183d5e8d82a90bbc6d"
@@ -3242,7 +3512,7 @@
    "name": "data/images/declaration-prealable-2221.jpg",
    "mode": 33188,
    "mtime": 1599745757,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "6e44e9aaf7a6ab8fd32f8d334c5044408d339a56a51b2656317e5becfa811697"
@@ -3251,7 +3521,7 @@
    "name": "data/images/ape-e85f.jpg",
    "mode": 33188,
    "mtime": 1777474329,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "293a431869d14c3f2ea0aa8a841c1597cf8637263c6a0bd8ead3ac600d0feb05"
@@ -3260,25 +3530,43 @@
    "name": "data/images/permis-de-construire-6b2f.jpg",
    "mode": 33188,
    "mtime": 1599746431,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "e684925484137435395fa1fce5f11dc8922762b4e0f9a51ac7a03e3adeaec0f8"
   },
   {
+   "name": "data/images/vignette-marche-solidaire-2026.jpg",
+   "mode": 33188,
+   "mtime": 1795267605,
+   "atime": 1795690796,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "576fcf672bda75d6c8741b73637463c3abff6634792504567a1f1ae2d183d258"
+  },
+  {
    "name": "data/images/icone-horaires.svg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794411831,
+   "atime": 1795690772,
    "uid": 100,
    "gid": 101,
    "sha256": "e42b35e0811541740abfb8e24a0a579e0fd9e26952afa61be60888ad6e3178e0"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-08-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770842,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "81b13fcd77775e4c448568981c8df216a8296bc50afdcb8a2540a3412fe1c824"
+  },
+  {
    "name": "data/images/branches.png",
    "mode": 33188,
    "mtime": 1780143922,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "a5f5122553c6e1e1f2d161cbd7fded4de8a5c5699ca59fae264ac9be77c61363"
@@ -3287,25 +3575,43 @@
    "name": "data/images/fete-du-village-septembre-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958561,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "f3234cda04b244c3ba060de709767292d527b307e241f61362582a55d924d273"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-18.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705396,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "04197ee17101a059284680fb96fbfbe28c91c42138f7e8b50f2c34e0c1658e05"
+  },
+  {
    "name": "data/images/chemin-1080.svg",
    "mode": 33188,
    "mtime": 1533726894,
-   "atime": 1794346687,
+   "atime": 1795717164,
    "uid": 100,
    "gid": 101,
    "sha256": "42cf5f81efcbb257bb7c46853d91e349e41db4c087fb8721ccb55845ac00e2b7"
   },
   {
+   "name": "data/images/marche-solidaire-novembre-2026-03-m.jpg",
+   "mode": 33188,
+   "mtime": 1795267605,
+   "atime": 1795770842,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "ae5aed18f85144a818c1fd1429c5265c07eadf0afa755d675c56a62054656681"
+  },
+  {
    "name": "data/images/maiade-2026-07-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "99d9d2384979cee99d40d93714960c3cdd87d1e23cb693e6a4957b6d258c995c"
@@ -3314,7 +3620,7 @@
    "name": "data/images/whatsapp-image-2026-10-16-at-11-11-05-4bfd.jpg",
    "mode": 33188,
    "mtime": 1792242086,
-   "atime": 1793996632,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "12ba36307cacfa66f4c1354ce671bb84259a54f1c6bec20910535947295047b1"
@@ -3323,16 +3629,25 @@
    "name": "data/images/flyer_fete_village_report-----f894.png",
    "mode": 33188,
    "mtime": 1784280722,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "f4607deea6071a90f0956a0cafa1331df6b2c50fd5bcaab023d3686d0e8d7362"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-22-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770842,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "414b9afdd8910d1af01dd5e342ec6335c8fe8aab374c87b1e3dc8156aca41539"
+  },
+  {
    "name": "data/images/.jpg",
    "mode": 33188,
    "mtime": 1512465780,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "606139baed2efe8099984c99227a18e1ea938dd7c1aef5b7b8f305a53d188ce5"
@@ -3341,7 +3656,7 @@
    "name": "data/images/2-a018.jpg",
    "mode": 33188,
    "mtime": 1782911012,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "5e80bcdbc6897470394d45df32972146daf83028709bb045011d40681d8616e3"
@@ -3350,7 +3665,7 @@
    "name": "data/images/ape.jpg",
    "mode": 33188,
    "mtime": 1777474566,
-   "atime": 1794354803,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "f467465a3ca819165c00ed816a82b21a6f27894ff11b4b95e41e17afe0da7ae8"
@@ -3359,7 +3674,7 @@
    "name": "data/images/maiade-2026-10-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "3b48267682042d3ddf9e069d7d73c0c66615d4c67e4b4397bf160af810f49d42"
@@ -3368,7 +3683,7 @@
    "name": "data/images/whatsapp-image-2026-07-15-at-11-32-31.jpg",
    "mode": 33188,
    "mtime": 1784279938,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "d2fe009dc95f15cff9eca026b7dd0454e1549669e79a1266bf8fb77ee8543efc"
@@ -3377,7 +3692,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "54c9bd7cd7bcf80dc4dcbd6371f30aae2cab2483ba24ff31aba4302bc01589b2"
@@ -3386,7 +3701,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794351257,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "7b61cfdfbb006e0cd3ce16061599ed72cd75301ad375c7d0a7a50da3840de458"
@@ -3395,7 +3710,7 @@
    "name": "data/images/chasse-aux-oeufs-de-paques-avril-2026-06.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793931824,
+   "atime": 1795741762,
    "uid": 100,
    "gid": 101,
    "sha256": "2d1cdd7f7f0a869ff2976e9295efa00d4d5e0bab45aaf8f26cb1cc4b4da34487"
@@ -3404,7 +3719,7 @@
    "name": "data/images/declaration-prealable.jpg",
    "mode": 33188,
    "mtime": 1599745744,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "558ba1cdfea26b40e8326d8c5417807a029134eaf765e31b4a36e25efff28a0b"
@@ -3413,16 +3728,25 @@
    "name": "data/images/fete-du-village-septembre-2026-06-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958562,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "ea0a11e3d32a7a72fddfc930c9fd0bc04a55dc957fbc17efd04e75731b58ae9e"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-02-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795756703,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "77e1958cb38c256c348d9636ded7a69c698aff331f5d2bc1e1cccfc4c56ce8fc"
+  },
+  {
    "name": "data/images/maiade-2026-01-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "03a37662d896bc5a00a9130a48c5bfa7f6629ee37c1125a8ceb32133d61cba6c"
@@ -3431,7 +3755,7 @@
    "name": "data/images/journee-citoyenne-mai-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "9e9956995c365c45e9236cb1eadb329da64a1a55a86a7731c0f194b190616c85"
@@ -3440,7 +3764,7 @@
    "name": "data/images/village-ambassadeur-fbba.png",
    "mode": 33188,
    "mtime": 1790254962,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "7b1e32252e88a0e204883a6c41bfada170a0a720d5ad27cca19a292a1cb8350f"
@@ -3449,7 +3773,7 @@
    "name": "data/images/asso-2-80e3.jpg",
    "mode": 33188,
    "mtime": 1601561618,
-   "atime": 1793996885,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "f50ccaed18f081820fcd382483f931604bb6f7c9ee33a8e951ca8e96f3f87ca3"
@@ -3458,7 +3782,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-05-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794076426,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "351898ef659598d716a5162f3bf90e0f7aa82a8b883c1cd8bbfc2feda291af8e"
@@ -3467,7 +3791,7 @@
    "name": "data/images/plan-7f15.jpg",
    "mode": 33188,
    "mtime": 1774972607,
-   "atime": 1794405262,
+   "atime": 1795685215,
    "uid": 100,
    "gid": 101,
    "sha256": "1b34203b7a84c82d88b5b70946fc26fc370bc3de597a7553c24b5951c8a0bd11"
@@ -3476,16 +3800,25 @@
    "name": "data/images/service-civique-cdc-0c51.jpg",
    "mode": 33188,
    "mtime": 1634195487,
-   "atime": 1793997168,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "764e2eaf435cf4dcd621ac2d7bdc1d919cf91f8da97845b8c7cbe198a0aee0a8"
   },
   {
+   "name": "data/images/marche-solidaire-novembre-2026-03.jpg",
+   "mode": 33188,
+   "mtime": 1795267605,
+   "atime": 1795770842,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "fa287cd38bc72453a2495500fada8077b8fd09d16553157e3411cb3288c7794f"
+  },
+  {
    "name": "data/images/flyer_fete_village_report-----a18d.png",
    "mode": 33188,
    "mtime": 1784280682,
-   "atime": 1793975205,
+   "atime": 1795770842,
    "uid": 100,
    "gid": 101,
    "sha256": "38825e00e6edc38dece6782ce165fb31dcdba731ea365c74ef45e9187812fd8e"
@@ -3494,7 +3827,7 @@
    "name": "data/images/arretechasse25072026-5ded.png",
    "mode": 33188,
    "mtime": 1785055320,
-   "atime": 1793927915,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "9a07dcff2e6d30c3307f8d4ccb2e6e421837b449e2c354a6a803241138a91de8"
@@ -3503,25 +3836,16 @@
    "name": "data/images/recensement-militaire-d784.jpg",
    "mode": 33188,
    "mtime": 1606226818,
-   "atime": 1794179896,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "93d39f0d9d845fbd2463b1b961ff79256c6d0419e81825b9b92efb783f9783d7"
   },
   {
-   "name": "data/images/benediction-tombes-2026-e6cd.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1794291324,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "b46a2a832e12d55a301a9db414821af41e33b39cad92b26f3f00d6e9f12908cb"
-  },
-  {
    "name": "data/images/fete-du-village-septembre-2026-05.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793968420,
+   "atime": 1795705408,
    "uid": 100,
    "gid": 101,
    "sha256": "ba572d7c0036a3540d2f3ce58614210e85c7d4577649627727262afd8a1d2781"
@@ -3530,7 +3854,7 @@
    "name": "data/images/maiade-2026-11-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "22e8f062a48b23aadce07bf4df04e18f8fcc34381cada9cf9f64b69b6eb6acc8"
@@ -3539,7 +3863,7 @@
    "name": "data/images/journee-citoyenne-mai-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "60cb9ff5bf8b2b23d00b0b27f988cc8194dc398c70e31a1909965d2b53edc4d2"
@@ -3548,7 +3872,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-07.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "b4ed1b236f01a5c13496a1a203cef63147e34824fac489a641865bf875ad5ea1"
@@ -3557,7 +3881,7 @@
    "name": "data/images/arr--t---municipaux.jpg",
    "mode": 33188,
    "mtime": 1606382418,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "972944f6f047cb779f32a86f66b73905789f61abe4ca88680c58094e8f3d3630"
@@ -3566,7 +3890,7 @@
    "name": "data/images/1-5e7e.jpg",
    "mode": 33188,
    "mtime": 1789430516,
-   "atime": 1794348564,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "89d59956c911e333431692da66c0060510fbf913832bd3d4f8ae06f9644ea354"
@@ -3575,7 +3899,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-10-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083225,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "10cf44184ad7fd81ccb033879849e41a7159ea9dc3a58a86291dd1f8ef37669f"
@@ -3584,7 +3908,7 @@
    "name": "data/images/cni-8d4c.jpg",
    "mode": 33188,
    "mtime": 1606227114,
-   "atime": 1794179895,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "35895f9e970879d57051224d5050c547097e806df1f0d89570a34ff3638ff25c"
@@ -3593,7 +3917,7 @@
    "name": "data/images/marche-producteur-7-juin-2026-6377.jpg",
    "mode": 33188,
    "mtime": 1780147093,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "e223f9f823198d8b41ec40c261123435d6d4a872604b938191161d4c3da1430f"
@@ -3602,7 +3926,7 @@
    "name": "data/images/journee-citoyenne-mai-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "ae2ecd1ad031b6c23da5739f04d0120d3afa07e11ab63cc4b294dd38d6196e14"
@@ -3611,7 +3935,7 @@
    "name": "data/images/logosite-c7b6.png",
    "mode": 33188,
    "mtime": 1774970759,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "d14adbb66ba8b80b0c47e8575f75130842aa62d2da0f12e2bea887ac4fc9aa46"
@@ -3620,7 +3944,7 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "8b1909428e71ea728f87c660c3e101c5a5f256b47715dd43e56393f597d4ea4a"
@@ -3629,7 +3953,7 @@
    "name": "data/images/journee-citoyenne-mai-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "4bc69efa843ff21867fdb3ead5a2603ecdcc32d9908ecbf13faecb1fcce05549"
@@ -3638,7 +3962,7 @@
    "name": "data/images/randogps.png",
    "mode": 33188,
    "mtime": 1600172703,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "3ab221b844cb282da0253653a21f70e0f78a28d6b64954fc45c82f10760ee933"
@@ -3647,7 +3971,7 @@
    "name": "data/images/mission-locale-15-avril-5eb4.jpg",
    "mode": 33188,
    "mtime": 1618477203,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "f0115634c37fa083e585680147da57de77b32da819f920ef467b64851fd33ebc"
@@ -3656,7 +3980,7 @@
    "name": "data/images/maiade-2026-05-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793966171,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "6d49f978a7ba672d98976bc6f07327b7ba9a98ee1251568b7ce8bd170fab5122"
@@ -3665,7 +3989,7 @@
    "name": "data/images/donna-libera-2-804e.jpg",
    "mode": 33188,
    "mtime": 1776764996,
-   "atime": 1793953458,
+   "atime": 1795731776,
    "uid": 100,
    "gid": 101,
    "sha256": "0e05e8182f51bb108f974ed0107319295c3d075e91acbbd2e36307478b6f79b9"
@@ -3674,7 +3998,7 @@
    "name": "data/images/portrait-stephanie-parcellier.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794352258,
+   "atime": 1795688466,
    "uid": 100,
    "gid": 101,
    "sha256": "b84c24bb8c3c6f25d4b78b248121cb01a91398e84203aac4f9b94a6829296948"
@@ -3683,7 +4007,7 @@
    "name": "data/images/2-6e2b.jpg",
    "mode": 33188,
    "mtime": 1780612372,
-   "atime": 1794282249,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "f4ffe1b45b4e2d1ea1ee1206014936b7c1d629cc46b70b2bab039a6cbdd125c8"
@@ -3692,7 +4016,7 @@
    "name": "data/images/soiree-dansante-septembre-2026-09.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "130a81fdf875fa6d5c733314984c825cc73968fc961a605d53424cf381d8e686"
@@ -3701,7 +4025,7 @@
    "name": "data/images/vignette-travaux-novembre-2026.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794411865,
+   "atime": 1795690805,
    "uid": 100,
    "gid": 101,
    "sha256": "cb551c7953e7f8ba5cd5cd7d76079959984a8ddb89504aed0d0958bc8760213e"
@@ -3710,16 +4034,25 @@
    "name": "data/images/4.jpg",
    "mode": 33188,
    "mtime": 1780612285,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "18160eed38a2e928900dc7d9aa6b711024037afe6c66475f68bb1fc911cf5699"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-couverture.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770843,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "135c77637aee60cdb5b70545de99608403ad1f1c1a422644de641ea276fcd8d9"
+  },
+  {
    "name": "data/images/flyer_fete_village_report-----110e.png",
    "mode": 33188,
    "mtime": 1782138304,
-   "atime": 1794357904,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "a1ac6eb18d721c4ac27d68ad13c084b842f4d390a2449841a794994d19c5e117"
@@ -3728,7 +4061,7 @@
    "name": "data/images/fete-des-voisins-2026-couverture.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794355754,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "7e1ad6e00e0a8913d90ba2ce31db00c7602a08f2542ee7bc0d695790ae4333e6"
@@ -3737,16 +4070,25 @@
    "name": "data/images/fete-du-village-septembre-2026-08-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793958561,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "f0b31e24fa3eaf5b3f2bb499f6f3d954e91d735ab96f6cfb91ffeb4278aea56f"
   },
   {
+   "name": "data/images/vignette-spectacle-noel-2026.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795690786,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "24a5749fc2117c9ba9d628a82cb94425e3176dccf5523995a249369aa077ab25"
+  },
+  {
    "name": "data/images/maiade-2026-10.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795726422,
    "uid": 100,
    "gid": 101,
    "sha256": "756440eac1dd9b5f25bb53dd7a1b14fd2d21752681af1ddc1e2d759148e9f536"
@@ -3755,7 +4097,7 @@
    "name": "data/images/permis-carte-grise-7f31.jpg",
    "mode": 33188,
    "mtime": 1606382943,
-   "atime": 1794272567,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "bc675af2ad9902929017effe17002e229f42487707473dd3235e8dd401aa65fe"
@@ -3764,7 +4106,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-06-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794076426,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "d5d782b7e75fab42bef4beeacd0418ca4b1f2561f0463b30119c6ed2ff44d785"
@@ -3773,79 +4115,97 @@
    "name": "data/images/marche-et-vide-grenier-juin-2026-02.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "863effe9abf0a47387d157e98bc29d8b30b927d3302d7649d736dfd31346ff1e"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-03-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795756703,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "9915fa95c254930a1b5faad5c63ea684abeefc3923d440e49caa05bb643a8dc1"
+  },
+  {
    "name": "data/images/vignette-mairie.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794411882,
+   "atime": 1795690814,
    "uid": 100,
    "gid": 101,
    "sha256": "a033e3a3ff3fa03b860f73735e7ac992b58342f49fdc2c6b87bc841061aada27"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-08.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705385,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "51d1eafa0d5d76182896627cfba9ab3dad09b475e60a5392dc5d3034bd23be47"
+  },
+  {
    "name": "data/images/marche-et-vide-grenier-juin-2026-06-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1794083226,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "4158533a8ee16e088a6589110ccf7cd2b63a2fdfcab089b1c00681475d50d9a2"
   },
   {
+   "name": "data/images/marche-solidaire-novembre-2026-02-m.jpg",
+   "mode": 33188,
+   "mtime": 1795267605,
+   "atime": 1795770843,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "93a3f56a9d188f79860b01af8ed91965c861950660854ac606dd575b048c9c28"
+  },
+  {
    "name": "data/images/whatsapp-image-2026-07-15-at-11-30-36.jpg",
    "mode": 33188,
    "mtime": 1784279932,
-   "atime": 1793975205,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "0587845d83666f13aa0d0d914e0874d48db37bed807c605a4c7e51e9bb62d9a6"
   },
   {
-   "name": "data/images/armoiries.png",
-   "mode": 33188,
-   "mtime": 1780395489,
-   "atime": 1793975205,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "fcb2cb9fc5b5371a06dceb54680c4565b2007cb698c76332d68d5c5eb0e49c88"
-  },
-  {
    "name": "data/images/fete-des-voisins-2026-01.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793927324,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "4f1c26a87047f4528da53884ac5a0d5d61a855683d9b29ab711ef607172e0ded"
   },
   {
-   "name": "data/images/armistice-11-novembre-2026.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1793929995,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "9e867b299a48bef6bf6ca255b3bb1dd2ab8de476622325d08fa211754c4d1ac7"
-  },
-  {
    "name": "data/images/fete-du-village-septembre-2026-04.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975206,
+   "atime": 1795695152,
    "uid": 100,
    "gid": 101,
    "sha256": "c5fa8f67b32970de27da31dffb3513bd81eeb0d8605d7528f05380692db73189"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-12.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795705390,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "4100de31382c5242d8d716783e0a6153e0f0f516d03a40fefd745a8114c369c6"
+  },
+  {
    "name": "data/images/emploi-jeunes-1-338d.jpg",
    "mode": 33188,
    "mtime": 1613050769,
-   "atime": 1793975206,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "e25abf674a405bb5bfb647bdfdeb2c4950e2bbfe32e7af7975b401625de5dda4"
@@ -3854,7 +4214,7 @@
    "name": "data/images/passeport-9773.jpg",
    "mode": 33188,
    "mtime": 1606382933,
-   "atime": 1794179894,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "ebaee945280f2994bf95c345ec8759bedf856866d09f39adcb70596184233ae5"
@@ -3863,7 +4223,7 @@
    "name": "data/images/icone-contact.svg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1794411835,
+   "atime": 1795690776,
    "uid": 100,
    "gid": 101,
    "sha256": "634fc45d2713dfd59c2a20949bcc062d68677c354d4ce7105eb85caef4c81a13"
@@ -3872,7 +4232,7 @@
    "name": "data/images/vigilancenoire.jpg",
    "mode": 33188,
    "mtime": 1784970715,
-   "atime": 1793975206,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "0c05e0de7628e04390dfb3bd111b3636343a97ba44f7a8e2a8d734bcebe0dcbc"
@@ -3881,16 +4241,25 @@
    "name": "data/images/donna-libera-2.jpg",
    "mode": 33188,
    "mtime": 1776764988,
-   "atime": 1793975206,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "a2c7c680f62ad919d7546babc0b28f5ede5e57c4f59d090503c679f4438781dd"
   },
   {
+   "name": "data/images/ceremonie-du-11-novembre-novembre-2026-21-m.jpg",
+   "mode": 33188,
+   "mtime": 1795264288,
+   "atime": 1795770843,
+   "uid": 100,
+   "gid": 101,
+   "sha256": "da56f5d6f96a9c504c2bf5ef6f059cc0c507699b4bf0bebc2412b42f15c703ae"
+  },
+  {
    "name": "data/images/village-ambassadeur-50da.png",
    "mode": 33188,
    "mtime": 1790254962,
-   "atime": 1794358328,
+   "atime": 1795690747,
    "uid": 100,
    "gid": 101,
    "sha256": "19f7700cfafa4e4f7a5c1fec8ee70bc8b1ef53ea1d3ad55334646061dc8d4724"
@@ -3899,7 +4268,7 @@
    "name": "data/images/fete2025.jpg",
    "mode": 33188,
    "mtime": 1774973216,
-   "atime": 1793975206,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "c7a1c2117be1d35b3ba8ab2c86ebf6b6dc0a7e79eaf56bfc1efbd3683ef91d14"
@@ -3908,7 +4277,7 @@
    "name": "data/images/arr--t---municipaux-fd36.jpg",
    "mode": 33188,
    "mtime": 1606382519,
-   "atime": 1793927914,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "ab54b18ec50c22a8f1893135b94bcb57e3659f8151c55bd6a7d32575d7289859"
@@ -3917,7 +4286,7 @@
    "name": "data/images/journee-citoyenne-mai-2026-02-m.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975206,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "b62a69854c62b382cb9da003001a5d5b2657adce6bbf4da66e15cbde43bac881"
@@ -3926,25 +4295,16 @@
    "name": "data/images/travaux-novembre-2026-03-m.jpg",
    "mode": 33188,
    "mtime": 1793979654,
-   "atime": 1793996632,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "5fcebef425da09a49ab4534f74b8148a8d77a0e36accf9117cb41648f37f6b0b"
   },
   {
-   "name": "data/images/benediction-tombes-2026.jpg",
-   "mode": 33188,
-   "mtime": 1793869622,
-   "atime": 1793965966,
-   "uid": 100,
-   "gid": 101,
-   "sha256": "b8bd2fc546dae7762d03522b4d44970ea89508bca3d64ce9f4d8e78fbec6becf"
-  },
-  {
    "name": "data/images/maison-noire.svg",
    "mode": 33188,
    "mtime": 1534145964,
-   "atime": 1793996687,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "2f6b4c0f22ec8b1eebd0c8de88f78f5c342d2212c68e69478c4a20bfca43905d"
@@ -3953,7 +4313,7 @@
    "name": "data/images/marche-des-producteurs-septembre-2026-03.jpg",
    "mode": 33188,
    "mtime": 1793869622,
-   "atime": 1793975206,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "8459b5848b5515a0ea0af3c74c032e10ca9f4d7e319feae8c74613a1bee01509"
@@ -3961,8 +4321,8 @@
   {
    "name": "data/rawdata/",
    "mode": 16877,
-   "mtime": 1793892793,
-   "atime": 1794413413,
+   "mtime": 1794414959,
+   "atime": 1795770836,
    "uid": 100,
    "gid": 101
   },
@@ -3970,7 +4330,7 @@
    "name": "data/rawdata/pi--ces----fournir-passeport.pdf",
    "mode": 33188,
    "mtime": 1585837526,
-   "atime": 1794323534,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "63b2b5a2d34365db754acefb6ab6ab330713f30ccea595eb3f5032179afe20a5"
@@ -3979,7 +4339,7 @@
    "name": "data/rawdata/20201124121235766.pdf",
    "mode": 33188,
    "mtime": 1606216275,
-   "atime": 1794263532,
+   "atime": 1795705440,
    "uid": 100,
    "gid": 101,
    "sha256": "bbe892022bfb260343098f064afdf4894f12a46cb1a43a7fe7147d481dd34c97"
@@ -3988,7 +4348,7 @@
    "name": "data/rawdata/pv_27042026.docx",
    "mode": 33188,
    "mtime": 1781703250,
-   "atime": 1794284414,
+   "atime": 1795705430,
    "uid": 100,
    "gid": 101,
    "sha256": "cfc8a4aa77ecc15f57cf5f6e710898d482caaf5ada62d576afa8908702cc6888"
@@ -3997,7 +4357,7 @@
    "name": "data/rawdata/arr--t---municipal-chasse-tamponne-2026.pdf",
    "mode": 33188,
    "mtime": 1785055342,
-   "atime": 1794068790,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "70f6efb9a55dcdd7e0c165d3102bb8fff8a93ac56bf7a9f921718833f002ddbc"
@@ -4006,7 +4366,7 @@
    "name": "data/rawdata/ligne_bus_473.pdf",
    "mode": 33188,
    "mtime": 1784725717,
-   "atime": 1794305656,
+   "atime": 1795705439,
    "uid": 100,
    "gid": 101,
    "sha256": "a5ae3130dbe75509e4af850ea44240dd3b271169f89a185830d3d64d7c6f8707"
@@ -4015,7 +4375,7 @@
    "name": "data/rawdata/pi--ces----fournir.pdf",
    "mode": 33188,
    "mtime": 1585835061,
-   "atime": 1794301933,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "64341e0c7b77d9df6a3ab6d06525732a114b408c743bdfc8450fefd78e791748"
@@ -4024,7 +4384,7 @@
    "name": "data/rawdata/30032026-4ee7.docx",
    "mode": 33188,
    "mtime": 1777469817,
-   "atime": 1794122233,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "4d60e9ee93a7de493a9cc0f63d1e94591af1155243671206dc4f82cddf36f2a1"
@@ -4033,7 +4393,7 @@
    "name": "data/rawdata/delib_salle_des_fetes.jpg",
    "mode": 33188,
    "mtime": 1775035535,
-   "atime": 1794114620,
+   "atime": 1795770843,
    "uid": 100,
    "gid": 101,
    "sha256": "c562cca1896f254dadd111c900f904816c4d875fa27f493e0c63c522c1d05b8c"
@@ -4042,7 +4402,7 @@
    "name": "data/rawdata/20032026.docx",
    "mode": 33188,
    "mtime": 1775232531,
-   "atime": 1794290671,
+   "atime": 1795705432,
    "uid": 100,
    "gid": 101,
    "sha256": "7f0f1cef8d658d10ce0e279263f42e6235b68da099ac9fda5ea2a6fe9f47bb02"
@@ -4051,7 +4411,7 @@
    "name": "data/rawdata/msp-cabinet-medical-emploi-du-temps-2526-3--1-.pdf",
    "mode": 33188,
    "mtime": 1777630671,
-   "atime": 1794111197,
+   "atime": 1795770844,
    "uid": 100,
    "gid": 101,
    "sha256": "586a654f1d793343c8c125e928533d7ac3e565f6dac0d2e95e9232ccd29b6a1d"
@@ -4060,7 +4420,7 @@
    "name": "data/rawdata/20210629110938764.pdf",
    "mode": 33188,
    "mtime": 1624957757,
-   "atime": 1794227725,
+   "atime": 1795705418,
    "uid": 100,
    "gid": 101,
    "sha256": "c037992fb93105d30417c4cdf0ce9d95906e74a4da6338cd211c1fd48afa96c1"
@@ -4069,7 +4429,7 @@
    "name": "data/rawdata/pv_15062026.docx",
    "mode": 33188,
    "mtime": 1788690272,
-   "atime": 1794240471,
+   "atime": 1795770844,
    "uid": 100,
    "gid": 101,
    "sha256": "8d0b32096fb5b2ab319a5210e0a6a8d2198672ad972e6b4ef9de49242bcdb047"
@@ -4078,7 +4438,7 @@
    "name": "data/rawdata/pv_01062026.docx",
    "mode": 33188,
    "mtime": 1781703260,
-   "atime": 1794369778,
+   "atime": 1795705428,
    "uid": 100,
    "gid": 101,
    "sha256": "7879f2ae412de957300defc56466d2651847a45ef7dbb33906a271cb672f7ce1"
@@ -4087,7 +4447,7 @@
    "name": "data/rawdata/pv_05062026.docx",
    "mode": 33188,
    "mtime": 1781703269,
-   "atime": 1794328088,
+   "atime": 1795705427,
    "uid": 100,
    "gid": 101,
    "sha256": "f9e0da828abca905d3a4ad7eb900cab5fed577f5dfb9c58a6928dd4def401406"
@@ -4096,7 +4456,7 @@
    "name": "data/ws_preferences.php",
    "mode": 33188,
    "mtime": 1789429979,
-   "atime": 1794359438,
+   "atime": 1795741212,
    "uid": 100,
    "gid": 101,
    "sha256": "abd364a8f46487fb9c53ff4e7355b51f6d5dbbb2e30a97f4cc4c8458271b1ac0"
@@ -4104,11 +4464,11 @@
   {
    "name": "_mysql_dump",
    "mode": 33188,
-   "mtime": 1794413413,
-   "atime": 1794413413,
+   "mtime": 1795772010,
+   "atime": 1795772010,
    "uid": 100,
    "gid": 101,
-   "sha256": "b997df0e068ce029aaf8561c9ac5e7ea5b3d205296b6120f7485cd1c1a6da668"
+   "sha256": "131f403d492ace8871ec684d70c0208d3be2da794f312c8fa62c45ccec149053"
   }
  ]
 }

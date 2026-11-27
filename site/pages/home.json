@@ -2094,12 +2094,724 @@
           "contents": [
            {
             "$class": "WsContainer",
-            "id": "Z906af494ba7170b",
+            "id": "Z996b094adac844e",
             "properties": 8208,
             "owner": {
              "$owner": "R"
             },
             "index": 0,
+            "user_style": 0,
+            "more_classes": null,
+            "embedded_css_rules": "",
+            "valign": null,
+            "model_id": 0,
+            "contents": [
+             {
+              "$class": "WsContainer",
+              "id": "Z1006b094adac84d7",
+              "properties": 270336,
+              "owner": {
+               "$owner": "R"
+              },
+              "index": 0,
+              "user_style": "Subdivision",
+              "more_classes": "carte_actu",
+              "embedded_css_rules": "",
+              "valign": null,
+              "model_id": 0,
+              "contents": [
+               {
+                "$class": "WsImage",
+                "id": "Y1016b094adac8560",
+                "properties": 4096,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 0,
+                "user_style": null,
+                "more_classes": "",
+                "embedded_css_rules": {
+                 "$text": [
+                  ".id_Y1016b094adac8560 {\r",
+                  "\tmargin-left: auto;\r",
+                  "\tmargin-right: auto;\r",
+                  "}\r"
+                 ]
+                },
+                "value": "vignette-marche-producteurs-sept2026.jpg",
+                "caption": "",
+                "href": "",
+                "tooltip": "Stand du marché des producteurs de Baigneaux",
+                "original_name": "vignette-marche-producteurs-sept2026.jpg",
+                "in_gallery": "0",
+                "uploaded_image": "vignette-marche-producteurs-sept2026.jpg",
+                "keep_format": "0",
+                "width": "200",
+                "height": "90",
+                "notFlexible": "0",
+                "name_in_model": "MY276a1ad396386f6"
+               },
+               {
+                "$class": "WsContainer",
+                "id": "Z1026b094adac85e9",
+                "properties": 8209,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 1,
+                "user_style": 0,
+                "more_classes": null,
+                "embedded_css_rules": "",
+                "valign": null,
+                "model_id": "",
+                "contents": [
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1036b094adac8673",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 0,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1046b094adac86fc",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_categorie_vie_communale",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>Vie communale</p>",
+                    "name_in_model": "MY236a1ea85d88b05"
+                   }
+                  ],
+                  "name_in_model": "MZ486a1ea85fc2a72"
+                 },
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1056b094adac8785",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 1,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1066b094adac880e",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_date",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>27 nov 2026</p>",
+                    "name_in_model": "MY236a1ea85fc04f7"
+                   }
+                  ],
+                  "name_in_model": "MZ496a1ea85fc2a83"
+                 }
+                ],
+                "name_in_model": "MZ246a1ea85fc052e"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1076b094adac8897",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 2,
+                "user_style": "titre_bulle_actu",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": "<p>Pause hivernale pour le march&eacute; des producteurs</p>",
+                "name_in_model": "MY206a1eb25e2c20a"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1086b094adac8920",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 3,
+                "user_style": "Texte_normal_align_gauche",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": {
+                 "$text": [
+                  "<p>Nos producteurs prennent un repos bien m&eacute;rit&eacute; : rendez-vous au printemps, programme complet d&eacute;but 2027 !</p>\r",
+                  "<p>&nbsp;</p>\r",
+                  "<p><a href=\"https://www.baigneaux.fr/actualites.html#pausemarche27112026\">Lire la suite -&gt;</a></p>"
+                 ]
+                },
+                "name_in_model": "MY186a199894dc501"
+               }
+              ],
+              "href": "",
+              "name_in_model": "MZ276a1ad2da70980"
+             }
+            ]
+           },
+           {
+            "$class": "WsContainer",
+            "id": "Z1066b018898e0849",
+            "properties": 8208,
+            "owner": {
+             "$owner": "R"
+            },
+            "index": 1,
+            "user_style": 0,
+            "more_classes": null,
+            "embedded_css_rules": "",
+            "valign": null,
+            "model_id": 0,
+            "contents": [
+             {
+              "$class": "WsContainer",
+              "id": "Z1076b018898e08d2",
+              "properties": 270336,
+              "owner": {
+               "$owner": "R"
+              },
+              "index": 0,
+              "user_style": "Subdivision",
+              "more_classes": "carte_actu",
+              "embedded_css_rules": "",
+              "valign": null,
+              "model_id": 0,
+              "contents": [
+               {
+                "$class": "WsImage",
+                "id": "Y1086b018898e095b",
+                "properties": 4096,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 0,
+                "user_style": null,
+                "more_classes": "",
+                "embedded_css_rules": {
+                 "$text": [
+                  ".id_Y1086b018898e095b {\r",
+                  "\tmargin-left: auto;\r",
+                  "\tmargin-right: auto;\r",
+                  "}\r"
+                 ]
+                },
+                "value": "vignette-spectacle-noel-2026.jpg",
+                "caption": "",
+                "href": "",
+                "tooltip": "Affiche du spectacle de Noël des communes de Baigneaux, Cessac et Montignac",
+                "original_name": "vignette-spectacle-noel-2026.jpg",
+                "in_gallery": "0",
+                "uploaded_image": "vignette-spectacle-noel-2026.jpg",
+                "keep_format": "0",
+                "width": "200",
+                "height": "90",
+                "notFlexible": "0",
+                "name_in_model": "MY276a1ad396386f6"
+               },
+               {
+                "$class": "WsContainer",
+                "id": "Z1096b018898e09e4",
+                "properties": 8209,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 1,
+                "user_style": 0,
+                "more_classes": null,
+                "embedded_css_rules": "",
+                "valign": null,
+                "model_id": "",
+                "contents": [
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1106b018898e0a6d",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 0,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1116b018898e0af6",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_categorie_vie_communale",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>Vie communale</p>",
+                    "name_in_model": "MY236a1ea85d88b05"
+                   }
+                  ],
+                  "name_in_model": "MZ486a1ea85fc2a72"
+                 },
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1126b018898e0b7f",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 1,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1136b018898e0c08",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_date",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>21 nov 2026</p>",
+                    "name_in_model": "MY236a1ea85fc04f7"
+                   }
+                  ],
+                  "name_in_model": "MZ496a1ea85fc2a83"
+                 }
+                ],
+                "name_in_model": "MZ246a1ea85fc052e"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1146b018898e0c91",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 2,
+                "user_style": "titre_bulle_actu",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": "<p>Spectacle de No&euml;l des trois communes</p>",
+                "name_in_model": "MY206a1eb25e2c20a"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1156b018898e0d1a",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 3,
+                "user_style": "Texte_normal_align_gauche",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": {
+                 "$text": [
+                  "<p>Dimanche 6 d&eacute;cembre &agrave; 15h, salle des f&ecirc;tes : &laquo; Au Pays Enchuint&eacute; &raquo;, avec nos voisins de Cessac et Montignac. Go&ucirc;ter offert, inscription en mairie.</p>\r",
+                  "<p>&nbsp;</p>\r",
+                  "<p><a href=\"https://www.baigneaux.fr/actualites.html#spectacle21112026\">Lire la suite&nbsp;-&gt;</a></p>"
+                 ]
+                },
+                "name_in_model": "MY186a199894dc501"
+               }
+              ],
+              "href": "",
+              "name_in_model": "MZ276a1ad2da70980"
+             }
+            ]
+           },
+           {
+            "$class": "WsContainer",
+            "id": "Z1026b018d76c45e9",
+            "properties": 8208,
+            "owner": {
+             "$owner": "R"
+            },
+            "index": 2,
+            "user_style": 0,
+            "more_classes": null,
+            "embedded_css_rules": "",
+            "valign": null,
+            "model_id": 0,
+            "contents": [
+             {
+              "$class": "WsContainer",
+              "id": "Z1036b018d76c4672",
+              "properties": 270336,
+              "owner": {
+               "$owner": "R"
+              },
+              "index": 0,
+              "user_style": "Subdivision",
+              "more_classes": "carte_actu",
+              "embedded_css_rules": "",
+              "valign": null,
+              "model_id": 0,
+              "contents": [
+               {
+                "$class": "WsImage",
+                "id": "Y1046b018d76c46fb",
+                "properties": 4096,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 0,
+                "user_style": null,
+                "more_classes": "",
+                "embedded_css_rules": {
+                 "$text": [
+                  ".id_Y1046b018d76c46fb {\r",
+                  "\tmargin-left: auto;\r",
+                  "\tmargin-right: auto;\r",
+                  "}\r"
+                 ]
+                },
+                "value": "vignette-influenza-aviaire-2026.jpg",
+                "caption": "",
+                "href": "",
+                "tooltip": "Alerte influenza aviaire : niveau de risque élevé depuis le 20 novembre 2026",
+                "original_name": "vignette-influenza-aviaire-2026.jpg",
+                "in_gallery": "0",
+                "uploaded_image": "vignette-influenza-aviaire-2026.jpg",
+                "keep_format": "0",
+                "width": "200",
+                "height": "90",
+                "notFlexible": "0",
+                "name_in_model": "MY276a1ad396386f6"
+               },
+               {
+                "$class": "WsContainer",
+                "id": "Z1056b018d76c4784",
+                "properties": 8209,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 1,
+                "user_style": 0,
+                "more_classes": null,
+                "embedded_css_rules": "",
+                "valign": null,
+                "model_id": "",
+                "contents": [
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1066b018d76c480d",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 0,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1076b018d76c4896",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_categorie_securite",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>S&eacute;curit&eacute;</p>",
+                    "name_in_model": "MY236a1ea85d88b05"
+                   }
+                  ],
+                  "name_in_model": "MZ486a1ea85fc2a72"
+                 },
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1086b018d76c491f",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 1,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1096b018d76c49a9",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_date",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>21 nov 2026</p>",
+                    "name_in_model": "MY236a1ea85fc04f7"
+                   }
+                  ],
+                  "name_in_model": "MZ496a1ea85fc2a83"
+                 }
+                ],
+                "name_in_model": "MZ246a1ea85fc052e"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1106b018d76c4a32",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 2,
+                "user_style": "titre_bulle_actu",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": "<p>Influenza aviaire : niveau de risque &laquo; &eacute;lev&eacute; &raquo;</p>",
+                "name_in_model": "MY206a1eb25e2c20a"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1116b018d76c4abb",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 3,
+                "user_style": "Texte_normal_align_gauche",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": {
+                 "$text": [
+                  "<p>D&eacute;claration en mairie, mise &agrave; l'abri des volailles, pas de rassemblement d'oiseaux : les mesures &agrave; respecter si vous avez des poules ou des canards.</p>\r",
+                  "<p>&nbsp;</p>\r",
+                  "<p><a href=\"https://www.baigneaux.fr/actualites.html#influenza21112026\">Lire la suite&nbsp;-&gt;</a></p>"
+                 ]
+                },
+                "name_in_model": "MY186a199894dc501"
+               }
+              ],
+              "href": "",
+              "name_in_model": "MZ276a1ad2da70980"
+             }
+            ]
+           },
+           {
+            "$class": "WsContainer",
+            "id": "Z1066b019b741f365",
+            "properties": 8208,
+            "owner": {
+             "$owner": "R"
+            },
+            "index": 3,
+            "user_style": 0,
+            "more_classes": null,
+            "embedded_css_rules": "",
+            "valign": null,
+            "model_id": 0,
+            "contents": [
+             {
+              "$class": "WsContainer",
+              "id": "Z1076b019b741f3ee",
+              "properties": 270336,
+              "owner": {
+               "$owner": "R"
+              },
+              "index": 0,
+              "user_style": "Subdivision",
+              "more_classes": "carte_actu",
+              "embedded_css_rules": "",
+              "valign": null,
+              "model_id": 0,
+              "contents": [
+               {
+                "$class": "WsImage",
+                "id": "Y1086b019b741f477",
+                "properties": 4096,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 0,
+                "user_style": null,
+                "more_classes": "",
+                "embedded_css_rules": {
+                 "$text": [
+                  ".id_Y1086b019b741f477 {\r",
+                  "\tmargin-left: auto;\r",
+                  "\tmargin-right: auto;\r",
+                  "}\r"
+                 ]
+                },
+                "value": "vignette-marche-solidaire-2026.jpg",
+                "caption": "",
+                "href": "",
+                "tooltip": "Les marcheurs sur la route, au milieu des vignes",
+                "original_name": "vignette-marche-solidaire-2026.jpg",
+                "in_gallery": "0",
+                "uploaded_image": "vignette-marche-solidaire-2026.jpg",
+                "keep_format": "0",
+                "width": "200",
+                "height": "90",
+                "notFlexible": "0",
+                "name_in_model": "MY276a1ad396386f6"
+               },
+               {
+                "$class": "WsContainer",
+                "id": "Z1096b019b741f500",
+                "properties": 8209,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 1,
+                "user_style": 0,
+                "more_classes": null,
+                "embedded_css_rules": "",
+                "valign": null,
+                "model_id": "",
+                "contents": [
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1106b019b741f589",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 0,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1116b019b741f612",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_categorie_vie_communale",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>Vie communale</p>",
+                    "name_in_model": "MY236a1ea85d88b05"
+                   }
+                  ],
+                  "name_in_model": "MZ486a1ea85fc2a72"
+                 },
+                 {
+                  "$class": "WsContainer",
+                  "id": "Z1126b019b741f69b",
+                  "properties": 8208,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 1,
+                  "user_style": 0,
+                  "more_classes": null,
+                  "embedded_css_rules": "",
+                  "valign": null,
+                  "model_id": "",
+                  "contents": [
+                   {
+                    "$class": "WsTextarea",
+                    "id": "Y1136b019b741f724",
+                    "properties": 264192,
+                    "owner": {
+                     "$owner": "R"
+                    },
+                    "index": 0,
+                    "user_style": "bulle_actu_date",
+                    "more_classes": "",
+                    "embedded_css_rules": "",
+                    "value": "<p>16 nov 2026</p>",
+                    "name_in_model": "MY236a1ea85fc04f7"
+                   }
+                  ],
+                  "name_in_model": "MZ496a1ea85fc2a83"
+                 }
+                ],
+                "name_in_model": "MZ246a1ea85fc052e"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1146b019b741f7ae",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 2,
+                "user_style": "titre_bulle_actu",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": "<p>Marche solidaire Novembre bleu</p>",
+                "name_in_model": "MY206a1eb25e2c20a"
+               },
+               {
+                "$class": "WsTextarea",
+                "id": "Y1156b019b741f837",
+                "properties": 2048,
+                "owner": {
+                 "$owner": "R"
+                },
+                "index": 3,
+                "user_style": "Texte_normal_align_gauche",
+                "more_classes": "",
+                "embedded_css_rules": "",
+                "value": {
+                 "$text": [
+                  "<p>Merci &agrave; toutes celles et ceux qui ont march&eacute; avec nous dimanche 15 novembre contre le cancer de la prostate. Retrouvez les photos.</p>\r",
+                  "<p>&nbsp;</p>\r",
+                  "<p><a href=\"https://www.baigneaux.fr/actualites.html#marche16112026\">Lire la suite&nbsp;-&gt;</a></p>"
+                 ]
+                },
+                "name_in_model": "MY186a199894dc501"
+               }
+              ],
+              "href": "",
+              "name_in_model": "MZ276a1ad2da70980"
+             }
+            ]
+           },
+           {
+            "$class": "WsContainer",
+            "id": "Z906af494ba7170b",
+            "properties": 8208,
+            "owner": {
+             "$owner": "R"
+            },
+            "index": 4,
             "user_style": 0,
             "more_classes": null,
             "embedded_css_rules": "",
@@ -2277,7 +2989,7 @@
             "owner": {
              "$owner": "R"
             },
-            "index": 1,
+            "index": 5,
             "user_style": 0,
             "more_classes": null,
             "embedded_css_rules": "",
@@ -2455,7 +3167,7 @@
             "owner": {
              "$owner": "R"
             },
-            "index": 2,
+            "index": 6,
             "user_style": 0,
             "more_classes": null,
             "embedded_css_rules": "",
@@ -2633,7 +3345,7 @@
             "owner": {
              "$owner": "R"
             },
-            "index": 3,
+            "index": 7,
             "user_style": 0,
             "more_classes": null,
             "embedded_css_rules": "",
@@ -2811,7 +3523,7 @@
             "owner": {
              "$owner": "R"
             },
-            "index": 4,
+            "index": 8,
             "user_style": 0,
             "more_classes": null,
             "embedded_css_rules": "",
@@ -2989,7 +3701,7 @@
             "owner": {
              "$owner": "R"
             },
-            "index": 5,
+            "index": 9,
             "user_style": 0,
             "more_classes": null,
             "embedded_css_rules": "",
@@ -3150,711 +3862,6 @@
                   "<p>Les tarifs de location de la salle des f&ecirc;tes &eacute;voluent &agrave; compter du 1er octobre.</p>\r",
                   "<p>&nbsp;</p>\r",
                   "<p><a href=\"https://www.baigneaux.fr/salle-fetes.html\">Lire la suite -&gt;</a></p>"
-                 ]
-                },
-                "name_in_model": "MY186a199894dc501"
-               }
-              ],
-              "href": "",
-              "name_in_model": "MZ276a1ad2da70980"
-             }
-            ]
-           },
-           {
-            "$class": "WsContainer",
-            "id": "Z426abce6df1ab51",
-            "properties": 8208,
-            "owner": {
-             "$owner": "R"
-            },
-            "index": 6,
-            "user_style": 0,
-            "more_classes": null,
-            "embedded_css_rules": "",
-            "valign": null,
-            "model_id": 0,
-            "contents": [
-             {
-              "$class": "WsContainer",
-              "id": "Z186a0b310b279f3",
-              "properties": 8192,
-              "owner": {
-               "$owner": "R"
-              },
-              "index": 0,
-              "user_style": "Subdivision",
-              "more_classes": "carte_actu",
-              "embedded_css_rules": "",
-              "valign": null,
-              "model_id": 0,
-              "contents": [
-               {
-                "$class": "WsImage",
-                "id": "Y276a1ad398e6e0c",
-                "properties": 4096,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 0,
-                "user_style": null,
-                "more_classes": "",
-                "embedded_css_rules": {
-                 "$text": [
-                  ".id_Y276a1ad398e6e0c {\r",
-                  "\tmargin-left: auto;\r",
-                  "\tmargin-right: auto;\r",
-                  "}\r"
-                 ]
-                },
-                "value": "vignette-fete-village-2026.jpg",
-                "caption": "",
-                "href": "",
-                "tooltip": "incendie",
-                "original_name": "vignette-fete-village-2026.jpg",
-                "in_gallery": "0",
-                "uploaded_image": "vignette-fete-village-2026.jpg",
-                "keep_format": "0",
-                "width": "290",
-                "height": "150",
-                "notFlexible": "0"
-               },
-               {
-                "$class": "WsContainer",
-                "id": "Z246a1ea86539cd4",
-                "properties": 8209,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 1,
-                "user_style": 0,
-                "more_classes": null,
-                "embedded_css_rules": "",
-                "valign": null,
-                "model_id": 0,
-                "contents": [
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z486a1ea8653c2bf",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 0,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": 0,
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y236a1ea862eb8f2",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_categorie_vie_communale",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>Vie communale</p>"
-                   }
-                  ]
-                 },
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z496a1ea8653c2d5",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 1,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": 0,
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y236a1ea86539cb4",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_date",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>28 sept 2026</p>"
-                   }
-                  ]
-                 }
-                ]
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y206a1eb27ce0883",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 2,
-                "user_style": "titre_bulle_actu",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": "<p>F&ecirc;te du village 2026</p>\r\n<p>&nbsp;</p>"
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y186a0b31088d802",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 3,
-                "user_style": "Texte_normal_align_gauche",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": {
-                 "$text": [
-                  "<p>Retrouvez les photos de notre F&ecirc;te du Village 2026!</p>\r",
-                  "<p>&nbsp;</p>\r",
-                  "<p>&nbsp;</p>\r",
-                  "<p><a href=\"https://www.baigneaux.fr/galerie-fete-du-village-septembre-2026.html\">Lire la suite&nbsp;-&gt;</a></p>\r",
-                  "<p></p>"
-                 ]
-                }
-               }
-              ],
-              "href": ""
-             }
-            ]
-           },
-           {
-            "$class": "WsContainer",
-            "id": "Z426aba1f597bf76",
-            "properties": 8208,
-            "owner": {
-             "$owner": "R"
-            },
-            "index": 7,
-            "user_style": 0,
-            "more_classes": null,
-            "embedded_css_rules": null,
-            "valign": null,
-            "model_id": 0,
-            "contents": [
-             {
-              "$class": "WsContainer",
-              "id": "Z286a1eac53e479d",
-              "properties": 270592,
-              "owner": {
-               "$owner": "R"
-              },
-              "index": 0,
-              "user_style": "Subdivision",
-              "more_classes": "carte_actu",
-              "embedded_css_rules": "",
-              "valign": null,
-              "model_id": 0,
-              "contents": [
-               {
-                "$class": "WsImage",
-                "id": "Y296a1eac53e479f",
-                "properties": 4096,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 0,
-                "user_style": null,
-                "more_classes": "",
-                "embedded_css_rules": {
-                 "$text": [
-                  ".id_Y296a1eac53e479f {\r",
-                  "\tmargin-left: auto;\r",
-                  "\tmargin-right: auto;\r",
-                  "}\r"
-                 ]
-                },
-                "value": "vignette-maiade-2026.jpg",
-                "caption": "",
-                "href": "",
-                "tooltip": "maiade",
-                "original_name": "vignette-maiade-2026.jpg",
-                "in_gallery": "0",
-                "uploaded_image": "vignette-maiade-2026.jpg",
-                "keep_format": "0",
-                "width": "290",
-                "height": "150",
-                "notFlexible": "0",
-                "name_in_model": "MY276a1ad3925cb57"
-               },
-               {
-                "$class": "WsContainer",
-                "id": "Z306a1eac53e47a2",
-                "properties": 8209,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 1,
-                "user_style": 0,
-                "more_classes": null,
-                "embedded_css_rules": "",
-                "valign": null,
-                "model_id": "",
-                "contents": [
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z316a1eac53e47a3",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 0,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": "",
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y326a1eac53e47a5",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_categorie_vie_communale",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>Vie communale</p>\r\n<p></p>",
-                    "name_in_model": "MY236a1ea870a735c"
-                   }
-                  ],
-                  "name_in_model": "MZ196a1ea87caecbe"
-                 },
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z336a1eac53e47a6",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 1,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": "",
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y346a1eac53e47a8",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_date",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>28 sept 2026</p>",
-                    "name_in_model": "MY246a1ea874c3840"
-                   }
-                  ],
-                  "name_in_model": "MZ216a1ea87caecc3"
-                 }
-                ],
-                "name_in_model": "MZ256a1ea874c385b"
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y206a1eb2238a578",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 2,
-                "user_style": "titre_bulle_actu",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": "<p>Photos de la Ma&iuml;ade</p>\r\n<p>&nbsp;</p>"
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y356a1eac53e47a9",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 3,
-                "user_style": "Texte_normal_align_gauche",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": {
-                 "$text": [
-                  "<p>Retour sur la ma&iuml;ade, o&ugrave; nos &eacute;lus ont plant&eacute; un magnolia en compagnie des habitants.</p>\r",
-                  "<p>&nbsp;</p>\r",
-                  "<p><a href=\"https://www.baigneaux.fr/galerie-maiade-2026.html\">Lire la suite&nbsp;-&gt;</a></p>\r",
-                  "<p></p>"
-                 ]
-                },
-                "name_in_model": "MY186a199a6fafd61"
-               }
-              ],
-              "href": "",
-              "name_in_model": "MZ186a199a729b794"
-             }
-            ]
-           },
-           {
-            "$class": "WsContainer",
-            "id": "Z906ae215f80073c",
-            "properties": 8208,
-            "owner": {
-             "$owner": "R"
-            },
-            "index": 8,
-            "user_style": 0,
-            "more_classes": null,
-            "embedded_css_rules": "",
-            "valign": null,
-            "model_id": 0,
-            "contents": [
-             {
-              "$class": "WsContainer",
-              "id": "Z916ae215f8007c5",
-              "properties": 270336,
-              "owner": {
-               "$owner": "R"
-              },
-              "index": 0,
-              "user_style": "Subdivision",
-              "more_classes": "carte_actu",
-              "embedded_css_rules": "",
-              "valign": null,
-              "model_id": 0,
-              "contents": [
-               {
-                "$class": "WsImage",
-                "id": "Y926ae215f80084e",
-                "properties": 4096,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 0,
-                "user_style": null,
-                "more_classes": "",
-                "embedded_css_rules": {
-                 "$text": [
-                  ".id_Y926ae215f80084e {\r",
-                  "\tmargin-left: auto;\r",
-                  "\tmargin-right: auto;\r",
-                  "}\r"
-                 ]
-                },
-                "value": "vignette-marche-producteurs-sept2026.jpg",
-                "caption": "",
-                "href": "",
-                "tooltip": "Stand du marché des producteurs",
-                "original_name": "vignette-marche-producteurs-sept2026.jpg",
-                "in_gallery": "0",
-                "uploaded_image": "vignette-marche-producteurs-sept2026.jpg",
-                "keep_format": "0",
-                "width": "200",
-                "height": "90",
-                "notFlexible": "0",
-                "name_in_model": "MY276a1ad396386f6"
-               },
-               {
-                "$class": "WsContainer",
-                "id": "Z936ae215f8008d7",
-                "properties": 8209,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 1,
-                "user_style": 0,
-                "more_classes": null,
-                "embedded_css_rules": "",
-                "valign": null,
-                "model_id": "",
-                "contents": [
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z946ae215f800960",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 0,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": "",
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y956ae215f8009e9",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_categorie_vie_communale",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>Vie communale</p>",
-                    "name_in_model": "MY236a1ea85d88b05"
-                   }
-                  ],
-                  "name_in_model": "MZ486a1ea85fc2a72"
-                 },
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z966ae215f800a72",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 1,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": "",
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y976ae215f800afb",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_date",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>22 sept 2026</p>",
-                    "name_in_model": "MY236a1ea85fc04f7"
-                   }
-                  ],
-                  "name_in_model": "MZ496a1ea85fc2a83"
-                 }
-                ],
-                "name_in_model": "MZ246a1ea85fc052e"
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y986ae215f800b84",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 2,
-                "user_style": "titre_bulle_actu",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": "<p>R&eacute;trospective sur notre march&eacute; des producteurs</p>",
-                "name_in_model": "MY206a1eb25e2c20a"
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y996ae215f800c0e",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 3,
-                "user_style": "Texte_normal_align_gauche",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": {
-                 "$text": [
-                  "<p>Retour sur notre 3&egrave;me march&eacute; des producteurs du 13 septembre et sa baguette &laquo; la Baigneaudaise &raquo;.</p>\r",
-                  "<p>&nbsp;</p>\r",
-                  "<p><a href=\"https://www.baigneaux.fr/actualites.html#marche13092026\">Lire la suite -&gt;</a></p>"
-                 ]
-                },
-                "name_in_model": "MY186a199894dc501"
-               }
-              ],
-              "href": "",
-              "name_in_model": "MZ276a1ad2da70980"
-             }
-            ]
-           },
-           {
-            "$class": "WsContainer",
-            "id": "Z1006ae215f800c97",
-            "properties": 8208,
-            "owner": {
-             "$owner": "R"
-            },
-            "index": 9,
-            "user_style": 0,
-            "more_classes": null,
-            "embedded_css_rules": "",
-            "valign": null,
-            "model_id": 0,
-            "contents": [
-             {
-              "$class": "WsContainer",
-              "id": "Z1016ae215f800d20",
-              "properties": 270336,
-              "owner": {
-               "$owner": "R"
-              },
-              "index": 0,
-              "user_style": "Subdivision",
-              "more_classes": "carte_actu",
-              "embedded_css_rules": "",
-              "valign": null,
-              "model_id": 0,
-              "contents": [
-               {
-                "$class": "WsImage",
-                "id": "Y1026ae215f800da9",
-                "properties": 4096,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 0,
-                "user_style": null,
-                "more_classes": "",
-                "embedded_css_rules": {
-                 "$text": [
-                  ".id_Y1026ae215f800da9 {\r",
-                  "\tmargin-left: auto;\r",
-                  "\tmargin-right: auto;\r",
-                  "}\r"
-                 ]
-                },
-                "value": "vignette-incendie-20260915.jpg",
-                "caption": "",
-                "href": "",
-                "tooltip": "Fumée de l'incendie au-dessus du bourg",
-                "original_name": "vignette-incendie-20260915.jpg",
-                "in_gallery": "0",
-                "uploaded_image": "vignette-incendie-20260915.jpg",
-                "keep_format": "0",
-                "width": "200",
-                "height": "90",
-                "notFlexible": "0",
-                "name_in_model": "MY276a1ad396386f6"
-               },
-               {
-                "$class": "WsContainer",
-                "id": "Z1036ae215f800e32",
-                "properties": 8209,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 1,
-                "user_style": 0,
-                "more_classes": null,
-                "embedded_css_rules": "",
-                "valign": null,
-                "model_id": "",
-                "contents": [
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z1046ae215f800ebb",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 0,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": "",
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y1056ae215f800f44",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_categorie_securite",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>S&eacute;curit&eacute;</p>",
-                    "name_in_model": "MY236a1ea85d88b05"
-                   }
-                  ],
-                  "name_in_model": "MZ486a1ea85fc2a72"
-                 },
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z1066ae215f800fcd",
-                  "properties": 8208,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 1,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": "",
-                  "contents": [
-                   {
-                    "$class": "WsTextarea",
-                    "id": "Y1076ae215f801056",
-                    "properties": 264192,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": "bulle_actu_date",
-                    "more_classes": "",
-                    "embedded_css_rules": "",
-                    "value": "<p>15 sept 2026</p>",
-                    "name_in_model": "MY236a1ea85fc04f7"
-                   }
-                  ],
-                  "name_in_model": "MZ496a1ea85fc2a83"
-                 }
-                ],
-                "name_in_model": "MZ246a1ea85fc052e"
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y1086ae215f8010df",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 2,
-                "user_style": "titre_bulle_actu",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": "<p>Incendie sur la commune</p>",
-                "name_in_model": "MY206a1eb25e2c20a"
-               },
-               {
-                "$class": "WsTextarea",
-                "id": "Y1096ae215f801168",
-                "properties": 2048,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 3,
-                "user_style": "Texte_normal_align_gauche",
-                "more_classes": "",
-                "embedded_css_rules": "",
-                "value": {
-                 "$text": [
-                  "<p>Un incendie s'est d&eacute;clar&eacute; &agrave; l'entr&eacute;e du bourg, direction Bellebat. Retour sur l'intervention.</p>\r",
-                  "<p>&nbsp;</p>\r",
-                  "<p><a href=\"https://www.baigneaux.fr/actualites.html#incendie20260915\">Lire la suite -&gt;</a></p>"
                  ]
                 },
                 "name_in_model": "MY186a199894dc501"
@@ -4061,168 +4068,7 @@
             "embedded_css_rules": "",
             "valign": null,
             "model_id": 0,
-            "contents": [
-             {
-              "$class": "WsContainer",
-              "id": "Z1696ae215f80318a",
-              "properties": 270592,
-              "owner": {
-               "$owner": "R"
-              },
-              "index": 0,
-              "user_style": "Subdivision",
-              "more_classes": "carte_evenement",
-              "embedded_css_rules": "",
-              "valign": null,
-              "model_id": 0,
-              "contents": [
-               {
-                "$class": "WsContainer",
-                "id": "Z1706ae215f803213",
-                "properties": 8192,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 0,
-                "user_style": 0,
-                "more_classes": "",
-                "embedded_css_rules": ".id_Z1706ae215f803213 {\r\n\tborder-width: 0px;\r\n}\r",
-                "valign": null,
-                "model_id": "",
-                "contents": [
-                 {
-                  "$class": "WsContainer",
-                  "id": "Z1716ae215f80329c",
-                  "properties": 8209,
-                  "owner": {
-                   "$owner": "R"
-                  },
-                  "index": 0,
-                  "user_style": 0,
-                  "more_classes": null,
-                  "embedded_css_rules": "",
-                  "valign": null,
-                  "model_id": "",
-                  "contents": [
-                   {
-                    "$class": "WsContainer",
-                    "id": "Z1726ae215f803325",
-                    "properties": 8208,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 0,
-                    "user_style": 0,
-                    "more_classes": null,
-                    "embedded_css_rules": "",
-                    "valign": null,
-                    "model_id": "",
-                    "contents": [
-                     {
-                      "$class": "WsTextarea",
-                      "id": "Y1736ae215f8033ae",
-                      "properties": 264192,
-                      "owner": {
-                       "$owner": "R"
-                      },
-                      "index": 0,
-                      "user_style": "bulle_agenda",
-                      "more_classes": "",
-                      "embedded_css_rules": "",
-                      "value": {
-                       "$text": [
-                        "<p><span style=\"font-size: 35px;\">15</span></p>\r",
-                        "<p><span style=\"font-size: 25px;\">NOV</span></p>"
-                       ]
-                      },
-                      "name_in_model": "MY276a1adf2be1eb0"
-                     }
-                    ],
-                    "name_in_model": "MZ556a1ae3d022fc5"
-                   },
-                   {
-                    "$class": "WsContainer",
-                    "id": "Z1746ae215f803437",
-                    "properties": 8208,
-                    "owner": {
-                     "$owner": "R"
-                    },
-                    "index": 1,
-                    "user_style": 0,
-                    "more_classes": null,
-                    "embedded_css_rules": ".id_Z1746ae215f803437 {\r\n\twidth: 75%;\r\n}\r",
-                    "valign": null,
-                    "model_id": "",
-                    "contents": [
-                     {
-                      "$class": "WsTextarea",
-                      "id": "Y1756ae215f8034c0",
-                      "properties": 264192,
-                      "owner": {
-                       "$owner": "R"
-                      },
-                      "index": 0,
-                      "user_style": "Texte_normal_align_gauche",
-                      "more_classes": "",
-                      "embedded_css_rules": "",
-                      "value": {
-                       "$text": [
-                        "<p><strong>Marche solidaire Novembre bleu</strong></p>\r",
-                        "<p><span>&nbsp;</span></p>\r",
-                        "<p><span>🕒 9h</span></p>\r",
-                        "<p><span>&nbsp;📍&nbsp;Devant la salle des f&ecirc;tes</span></p>"
-                       ]
-                      },
-                      "name_in_model": "MY2969cbcd658e93b"
-                     }
-                    ],
-                    "name_in_model": "MZ566a1ae3d022fd5"
-                   }
-                  ],
-                  "name_in_model": "MZ276a1ae3d020fec"
-                 }
-                ],
-                "name_in_model": "MZ276a1ae3cddfc85",
-                "href": ""
-               },
-               {
-                "$class": "WsImage",
-                "id": "Y1766ae215f80354a",
-                "properties": 4096,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 1,
-                "user_style": null,
-                "more_classes": "",
-                "embedded_css_rules": {
-                 "$text": [
-                  ".id_Y1766ae215f80354a {\r",
-                  "\topacity: 0.97;\r",
-                  "\tmargin-left: auto;\r",
-                  "\tmargin-right: auto;\r",
-                  "\tpadding: 0px;\r",
-                  "}\r"
-                 ]
-                },
-                "value": "marche-novembre-bleu-2026-2573.jpg",
-                "caption": "",
-                "href": "",
-                "tooltip": "Affiche de la marche solidaire Novembre bleu du 15 novembre 2026",
-                "original_name": "marche-novembre-bleu-2026.jpg",
-                "in_gallery": "1",
-                "uploaded_image": "marche-novembre-bleu-2026.jpg",
-                "keep_format": "0",
-                "width": "166",
-                "height": "249",
-                "notFlexible": "0",
-                "name_in_model": "MY2969cbce2d7ec49"
-               }
-              ],
-              "href": "",
-              "name_in_model": "MZ2969cbcd685cee6"
-             }
-            ]
+            "contents": []
            },
            {
             "$class": "WsContainer",
@@ -4553,7 +4399,7 @@
                 "value": "flyer_noel_2026-0585.png",
                 "caption": "",
                 "href": "",
-                "tooltip": "Affiche du spectacle de Noël 2026",
+                "tooltip": "Affiche du spectacle de Noël « Au Pays Enchuinté », dimanche 6 décembre 2026 à 15h, salle des fêtes de Baigneaux",
                 "original_name": "flyer_noel_2026.png",
                 "in_gallery": "1",
                 "uploaded_image": "flyer_noel_2026.png",
