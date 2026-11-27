@@ -11,6 +11,22 @@ Mise en place le 29/10/2026 (`tools/oneoff/2026-10-29_boite_a_idees.py`).
   (en-tête Reply-To) s'il a laissé son adresse.
 - **Rien n'est stocké** sur le serveur : le message n'existe que dans les boîtes mail.
 
+## Correctif du 27/11/2026 : bouton « Envoyer » inactif
+
+Le formulaire créé le 29/10 portait le drapeau « conteneur vertical » : WebSiCo l'affichait comme un
+conteneur système (`<div>`), sans balise `<form>` ni script de contrôle, et le bouton n'envoyait
+rien. Les tests du 29/10 postaient les champs directement au serveur, ce qui masquait le problème.
+`tools/oneoff/2026-11-27_boite_a_idees_form.py` en refait un conteneur utilisateur (comme ceux de
+l'éditeur) dont les champs sont dans un conteneur système vertical ; `.boite_idees` reçoit
+`clear: both` (le texte d'introduction est flottant). Vérifié en local dans un navigateur :
+captcha juste → page « Merci » et mail reçu ; captcha faux → alerte, rien n'est envoyé.
+
+À savoir :
+- un envoi moins d'une seconde après l'affichage de la page est rejeté (page blanche) : protection
+  anti-robot de WebSiCo, sans effet pour un habitant ;
+- la vérification du captcha dans le navigateur (`ws_service.html?WS_CMD=check_captcha`) reste
+  sensible à la casse, contrairement au contrôle final : taper `k` pour `K` déclenche l'alerte.
+
 ## Protections
 
 | Risque | Protection |
@@ -44,6 +60,9 @@ L'adresse d'expéditeur doit être autorisée par le relais et par le SPF/DKIM d
 sinon les mails arrivent en spam (Gmail surtout).
 
 ### 2. Correctif WebSiCo 6.1 pour PHP 8 : `tools/serveur/websico-formulaires-php8.patch`
+
+**Note du 27/11/2026** : la version WebSiCo publiée le 05/11/2026 (« php8.3 compatibility ») contient
+déjà l'équivalent de ce correctif ; il ne s'applique plus (et n'est plus nécessaire) sur elle.
 
 À appliquer à la racine du site : `patch -p1 < websico-formulaires-php8.patch`
 (vérifié : s'applique proprement sur WebSiCo 6.1).

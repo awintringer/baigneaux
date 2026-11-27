@@ -40,3 +40,7 @@ et docs/FORMAT.md). Langue de travail : français.
 - CSS : `python3 tools/check_css.py` doit passer (pas de commentaires, styles nommés simples,
   le reste en un bloc `@media` par règle) ; sinon l'éditeur WYSIWYG de WebSiCo est cassé.
   Vérifier aussi `node tools/local/edit_mode.js` (0 erreur JS) avant de livrer.
+- Images : `python3 tools/optim_images.py` avant le build allège les images de plus de 300 Ko (même nom,
+  même format, 1600 px max) ; les documents de `data/rawdata` ne sont pas touchés.
+- Fichiers à la racine du site (`site/root/` : robots.txt, favicon.ico, apple-touch-icon*.png) et
+  `sitemap.xml` (généré) : ajoutés à l'archive par `tools/build.py` (`--no-root` pour s'en passer).

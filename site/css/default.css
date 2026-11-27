@@ -1371,6 +1371,7 @@ border-color: #000000;
 }
 @media all {
 	.boite_idees {
+		clear: both;
 		background: #e7f1e8;
 		border: 1px solid #b9d5c0;
 		border-radius: 14px;

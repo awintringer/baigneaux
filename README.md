@@ -82,7 +82,8 @@ et le remplace par `__WS_PWD__` dans le dépôt. Le dépôt étant public, ce fi
 | Outil | Rôle |
 |---|---|
 | `tools/unpack.py` | export `.ws_data` → `site/` |
-| `tools/build.py` | `site/` → archive importable |
+| `tools/build.py` | `site/` → archive importable (+ `site/root/` et `sitemap.xml` à la racine du site) |
+| `tools/optim_images.py` | allège les images lourdes (même nom, même format) avant le build |
 | `tools/preview_local.py` | charge `site/` (ou une archive) dans l'instance WebSiCo locale |
 | `tools/local/` | installation de l'instance locale, captures, import via l'admin (docs/LOCAL.md) |
 | `tools/urls.py` | réécriture des URL du site selon la cible |

@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /ws_tools.html
+Disallow: /ws_service.html
+Disallow: /*?mode=1
+
+Sitemap: https://www.baigneaux.fr/sitemap.xml

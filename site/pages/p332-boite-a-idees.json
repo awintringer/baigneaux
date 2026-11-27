@@ -679,7 +679,7 @@
               "valign": null,
               "model_id": 0,
               "id": "Z956ae32ee5f00bc",
-              "properties": 1056770,
+              "properties": 1056768,
               "owner": {
                "$owner": "R"
               },
@@ -689,106 +689,122 @@
               "embedded_css_rules": "",
               "contents": [
                {
-                "$class": "WssInputField",
-                "type": "select",
-                "required": {
-                 "$bool": true
-                },
-                "params": {
-                 "$text": [
-                  "Site internet\r",
-                  "Évènements et activités\r",
-                  "Services\r",
-                  "Plaintes\r",
-                  "Remerciements\r",
-                  "Autre"
-                 ]
-                },
-                "htmlName": "",
-                "value": "Catégorie",
-                "id": "Y906ae32ee5efe0e",
-                "properties": 1024,
+                "$class": "WsContainer",
+                "valign": null,
+                "model_id": 0,
+                "contents": [
+                 {
+                  "$class": "WssInputField",
+                  "type": "select",
+                  "required": {
+                   "$bool": true
+                  },
+                  "params": {
+                   "$text": [
+                    "Site internet\r",
+                    "Évènements et activités\r",
+                    "Services\r",
+                    "Plaintes\r",
+                    "Remerciements\r",
+                    "Autre"
+                   ]
+                  },
+                  "htmlName": "",
+                  "value": "Catégorie",
+                  "id": "Y906ae32ee5efe0e",
+                  "properties": 1024,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 0,
+                  "user_style": "",
+                  "more_classes": "",
+                  "embedded_css_rules": ""
+                 },
+                 {
+                  "$class": "WssInputField",
+                  "type": "text",
+                  "required": {
+                   "$bool": true
+                  },
+                  "params": 8,
+                  "htmlName": "",
+                  "value": "Votre message",
+                  "id": "Y916ae32ee5efe97",
+                  "properties": 1024,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 1,
+                  "user_style": "",
+                  "more_classes": "",
+                  "embedded_css_rules": ""
+                 },
+                 {
+                  "$class": "WssInputField",
+                  "type": "email",
+                  "required": {
+                   "$bool": false
+                  },
+                  "params": 0,
+                  "htmlName": "",
+                  "value": "Votre adresse mail (facultatif, pour que nous puissions vous répondre)",
+                  "id": "Y926ae32ee5eff20",
+                  "properties": 1024,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 2,
+                  "user_style": "",
+                  "more_classes": "",
+                  "embedded_css_rules": ""
+                 },
+                 {
+                  "$class": "WssInputField",
+                  "type": "captcha",
+                  "required": {
+                   "$bool": true
+                  },
+                  "params": 0,
+                  "htmlName": "",
+                  "value": "Recopiez les caractères de l’image",
+                  "id": "Y936ae32ee5effaa",
+                  "properties": 1024,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 3,
+                  "user_style": "",
+                  "more_classes": "",
+                  "embedded_css_rules": ""
+                 },
+                 {
+                  "$class": "WssInputField",
+                  "type": "submit",
+                  "required": {
+                   "$bool": false
+                  },
+                  "params": 0,
+                  "htmlName": "",
+                  "value": "Envoyer",
+                  "id": "Y946ae32ee5f0033",
+                  "properties": 1024,
+                  "owner": {
+                   "$owner": "R"
+                  },
+                  "index": 4,
+                  "user_style": "",
+                  "more_classes": "",
+                  "embedded_css_rules": ""
+                 }
+                ],
+                "id": "Z906b094fb6d0c55",
+                "properties": 8210,
                 "owner": {
                  "$owner": "R"
                 },
                 "index": 0,
-                "user_style": "",
-                "more_classes": "",
-                "embedded_css_rules": ""
-               },
-               {
-                "$class": "WssInputField",
-                "type": "text",
-                "required": {
-                 "$bool": true
-                },
-                "params": 8,
-                "htmlName": "",
-                "value": "Votre message",
-                "id": "Y916ae32ee5efe97",
-                "properties": 1024,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 1,
-                "user_style": "",
-                "more_classes": "",
-                "embedded_css_rules": ""
-               },
-               {
-                "$class": "WssInputField",
-                "type": "email",
-                "required": {
-                 "$bool": false
-                },
-                "params": 0,
-                "htmlName": "",
-                "value": "Votre adresse mail (facultatif, pour que nous puissions vous répondre)",
-                "id": "Y926ae32ee5eff20",
-                "properties": 1024,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 2,
-                "user_style": "",
-                "more_classes": "",
-                "embedded_css_rules": ""
-               },
-               {
-                "$class": "WssInputField",
-                "type": "captcha",
-                "required": {
-                 "$bool": true
-                },
-                "params": 0,
-                "htmlName": "",
-                "value": "Recopiez les caractères de l’image",
-                "id": "Y936ae32ee5effaa",
-                "properties": 1024,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 3,
-                "user_style": "",
-                "more_classes": "",
-                "embedded_css_rules": ""
-               },
-               {
-                "$class": "WssInputField",
-                "type": "submit",
-                "required": {
-                 "$bool": false
-                },
-                "params": 0,
-                "htmlName": "",
-                "value": "Envoyer",
-                "id": "Y946ae32ee5f0033",
-                "properties": 1024,
-                "owner": {
-                 "$owner": "R"
-                },
-                "index": 4,
-                "user_style": "",
+                "user_style": 0,
                 "more_classes": "",
                 "embedded_css_rules": ""
                }

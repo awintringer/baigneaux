@@ -18,6 +18,14 @@ preferences and admin password untouched (and the build needs no secret at all).
 --with-prefs  include data/ws_preferences.php, re-injecting the password hash from
               secrets/ws_pwd (or env WS_PWD). Needed only for a byte-identical rebuild.
 --verify F    fail unless the output is byte-identical to F (use with --with-prefs --target asis).
+--no-root     leave out the site-root files (see below).
+
+Site-root files: everything in site/root/ (robots.txt, favicon.ico, apple-touch-icon*.png) plus a
+sitemap.xml generated from the published pages (no_robots = 0) are added at the archive root.
+The import is a plain `unzip -o` in the site directory, so they land next to index.php, where
+Apache serves them directly (.htaccess only rewrites missing files). Exports never contain them
+and the purge ignores the site root: they stay in place until replaced. The sitemap always
+lists https://www.baigneaux.fr URLs (it is only meaningful in production).
 
 Unchanged files keep their original zip metadata (order, dates, owner).
 """
@@ -46,6 +54,22 @@ def build_dump(site, base=None):
     d = Dump(b''); d.lines = lines
     return d.to_bytes()
 
+def sitemap(site):
+    """sitemap.xml of the published, indexable pages (production URLs)."""
+    import glob
+    from xml.sax.saxutils import escape
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for f in sorted(glob.glob(os.path.join(site, 'pages', '*.json'))):
+        row = json.load(open(f, encoding='utf-8'))['row']
+        root = row[-1].get('$php', {}) if isinstance(row[-1], dict) else {}
+        if str(root.get('no_robots', '0')) == '1': continue
+        url_id = row[2]
+        loc = urls.CANONICAL + ('/' if url_id == 'home' else f'/{url_id}.html')
+        out.append(f'  <url><loc>{escape(loc)}</loc></url>')  # pas de lastmod : les dates WebSiCo ne suivent pas les modifications
+    out.append('</urlset>')
+    return ('\n'.join(out) + '\n').encode('utf-8')
+
 def password():
     pw = os.environ.get('WS_PWD')
     p = os.path.join(ROOT, 'secrets', 'ws_pwd')
@@ -61,6 +85,7 @@ def main():
     ap.add_argument('--light', action='store_true')
     ap.add_argument('--with-prefs', action='store_true')
     ap.add_argument('--verify')
+    ap.add_argument('--no-root', action='store_true')
     a = ap.parse_args()
     site = os.path.join(ROOT, a.site); verify = a.verify; base = urls.resolve(a.target)
     tag = a.target if a.target in urls.TARGETS or a.target == 'asis' else 'custom'
@@ -78,6 +103,12 @@ def main():
             open(prefs, 'wb').write(t)
         else:
             os.remove(prefs)
+    root_files = []
+    if not a.no_root and not verify:
+        rootdir = os.path.join(site, 'root')
+        for nm in sorted(os.listdir(rootdir)) if os.path.isdir(rootdir) else []:
+            shutil.copy2(os.path.join(rootdir, nm), os.path.join(stage, nm)); root_files.append(nm)
+        open(os.path.join(stage, 'sitemap.xml'), 'wb').write(sitemap(site)); root_files.append('sitemap.xml')
     dump = build_dump(site, base)
     open(os.path.join(stage, '_mysql_dump'), 'wb').write(dump)
     # order: original entries first, then new ones
@@ -87,7 +118,7 @@ def main():
         dirs.sort(); files.sort(); rel = os.path.relpath(r, stage)
         for nm in [x + '/' for x in dirs] + files:
             n = os.path.normpath(os.path.join(rel, nm)) + ('/' if nm.endswith('/') else '')
-            if n in known or (n.endswith('/') and n.count('/') == 1): continue
+            if n in known or n in root_files or (n.endswith('/') and n.count('/') == 1): continue
             order.append(n)
     now = int(time.time()); changed = []
     for n in sorted(order, key=lambda x: -x.count('/')):
@@ -109,6 +140,7 @@ def main():
         else: os.utime(p, (now, now))
     if a.light:
         order = [n for n in order if n in changed or n == '_mysql_dump']
+    order += root_files
     if os.path.exists(out): os.remove(out)
     subprocess.run(['zip', '-q', '-@', out], cwd=stage, input='\n'.join(order).encode(), check=True)
     shutil.rmtree(tmp)
